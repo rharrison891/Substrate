@@ -6,9 +6,11 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Automating the boring parts of WPF development.">
+        <meta name="description" content="Reusable controls, themes, and MVVM building blocks for WPF.">
       
       
+      
+        <link rel="canonical" href="https://substratesolutions.co.uk/notify/">
       
       
         <link rel="prev" href="../features/">
@@ -21,18 +23,18 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
-        <title>Notify - Substrate Docs</title>
+        <title>Observable view models - Substrate Docs</title>
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -74,7 +76,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#notify-attribute" class="md-skip">
+        <a href="#observable-view-models" class="md-skip">
           Skip to content
         </a>
       
@@ -110,7 +112,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Notify
+              Observable view models
             
           </span>
         </div>
@@ -257,14 +259,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../features/" class="md-nav__link">
+      <a href="../getting-started/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Features
+    Getting started
   
 
     
@@ -304,7 +306,7 @@
   <span class="md-ellipsis">
     
   
-    Attributes
+    Framework
   
 
     
@@ -320,11 +322,39 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Attributes
+    Framework
   
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
             
               
                 
@@ -342,24 +372,6 @@
         
       
       
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Notify
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -367,7 +379,7 @@
   <span class="md-ellipsis">
     
   
-    Notify
+    Observable view models
   
 
     
@@ -376,80 +388,6 @@
   
 
       </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#what-it-does" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        ✨ What it does
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#benefits" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        🎯 Benefits
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#generated-property" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        🔎 Generated property
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#notes" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        📌 Notes
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#how-notify-works" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        📄 How Notify Works
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
       
     </li>
   
@@ -470,7 +408,7 @@
   <span class="md-ellipsis">
     
   
-    Dependency Property
+    Dependency properties
   
 
     
@@ -498,7 +436,7 @@
   <span class="md-ellipsis">
     
   
-    Theme
+    Themes
   
 
     
@@ -526,7 +464,7 @@
   <span class="md-ellipsis">
     
   
-    IconPack
+    Icons
   
 
     
@@ -554,7 +492,7 @@
   <span class="md-ellipsis">
     
   
-    Fonts
+    Typography
   
 
     
@@ -595,69 +533,6 @@
     
   
   
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#what-it-does" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        ✨ What it does
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#benefits" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        🎯 Benefits
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#generated-property" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        🔎 Generated property
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#notes" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        📌 Notes
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#how-notify-works" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        📄 How Notify Works
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
 </nav>
                   </div>
                 </div>
@@ -676,83 +551,8 @@
   
 
 
-<h1 id="notify-attribute">Notify Attribute</h1>
-<p>The [Notify] attribute generates boilerplate for property change
-notification, so you don’t have to manually write INotifyPropertyChanged
-logic.
-It is designed for MVVM scenarios where you want clean view-models without repeating the same patterns.</p>
-<h2 id="what-it-does">✨ What it does</h2>
-<p>Normally you would write:
-<div class="highlight"><pre><span></span><code><span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">Person</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">INotifyPropertyChanged</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">private</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">_name</span><span class="p">;</span>
-<span class="k">public</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">Name</span>
-<span class="p">{</span>
-<span class="w">    </span><span class="k">get</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">_name</span><span class="p">;</span>
-<span class="w">    </span><span class="k">set</span>
-<span class="w">    </span><span class="p">{</span>
-<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">_name</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="k">value</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="p">;</span>
-
-<span class="w">        </span><span class="n">_name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">value</span><span class="p">;</span>
-<span class="w">        </span><span class="n">OnPropertyChanged</span><span class="p">(</span><span class="k">nameof</span><span class="p">(</span><span class="n">Name</span><span class="p">));</span>
-<span class="w">    </span><span class="p">}</span>
-<span class="p">}</span>
-<span class="k">public</span><span class="w"> </span><span class="k">event</span><span class="w"> </span><span class="n">PropertyChangedEventHandler</span><span class="o">?</span><span class="w"> </span><span class="n">PropertyChanged</span><span class="p">;</span>
-<span class="k">protected</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">OnPropertyChanged</span><span class="p">(</span><span class="kt">string</span><span class="w"> </span><span class="n">propertyName</span><span class="p">)</span>
-<span class="w">    </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">PropertyChanged</span><span class="o">?.</span><span class="n">Invoke</span><span class="p">(</span><span class="k">this</span><span class="p">,</span><span class="w"> </span><span class="k">new</span><span class="p">(</span><span class="n">propertyName</span><span class="p">));</span>
-<span class="p">}</span>
-</code></pre></div>
-With [Notify], you simply declare the backing field:
-<div class="highlight"><pre><span></span><code><span class="k">public</span><span class="w"> </span><span class="k">partial</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">Person</span><span class="w"> </span>
-<span class="p">{</span><span class="w"> </span>
-<span class="w">    </span><span class="na">[Notify]</span><span class="w"> </span>
-<span class="w">    </span><span class="k">private</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">_name</span><span class="p">;</span><span class="w"> </span>
-<span class="p">}</span><span class="w"> </span>
-</code></pre></div>
-The generator creates the property, backing logic, and notification code automatically.</p>
-<h2 id="benefits">🎯 Benefits</h2>
-<p>No duplicated OnPropertyChanged code
-Strongly-typed, compiler-generated properties
-Easier refactoring (rename the field → property updates automatically)
-Less noise in your view-models</p>
-<h2 id="generated-property">🔎 Generated property</h2>
-<p>From the field:
-<code>[Notify] private string _name;</code>
-The generator produces something like:
-<div class="highlight"><pre><span></span><code><span class="k">public</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">Name</span><span class="w"> </span><span class="p">{</span><span class="w"> </span>
-<span class="w">    </span><span class="k">get</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">_name</span><span class="p">;</span><span class="w"> </span>
-<span class="w">    </span><span class="k">set</span><span class="w"> </span>
-<span class="w">    </span><span class="p">{</span><span class="w"> </span>
-<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">_name</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="k">value</span><span class="p">)</span><span class="w"> </span><span class="k">return</span><span class="p">;</span>
-<span class="w">        </span><span class="n">_name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">value</span><span class="p">;</span>
-<span class="w">        </span><span class="n">OnPropertyChanged</span><span class="p">(</span><span class="k">nameof</span><span class="p">(</span><span class="n">Name</span><span class="p">));</span>
-<span class="w">    </span><span class="p">}</span>
-<span class="p">}</span><span class="w"> </span>
-</code></pre></div>
-The exact output may vary slightly, but the behavior is always the same.</p>
-<h2 id="notes">📌 Notes</h2>
-<p>Works in any class marked partial
-Requires INotifyPropertyChanged support in your base type
-Generated code is placed in a .g.cs file — do not edit it</p>
-<h2 id="how-notify-works">📄 How Notify Works</h2>
-<p>When you mark a backing field with <code>[Notify]</code>, the generator:</p>
-<ul>
-<li>Ensures the type implements <code>INotifyPropertyChanged</code></li>
-<li>Generates a public property for the field</li>
-<li>Raises 'OnPropertyChanged' when the value changes</li>
-<li>Skips notifications when the value hasn’t changed</li>
-<li>(Optional) generates strongly-typed change hooks</li>
-</ul>
-<p>If hooks are enabled for the field, the following methods are available:</p>
-<ul>
-<li><code>OnXChanging(oldValue, ref newValue, ref cancel)</code></li>
-<li><code>OnXChanged(oldValue, newValue)</code></li>
-</ul>
-<p>Use these to:</p>
-<ul>
-<li>validate and cancel changes</li>
-<li>modify the incoming value (coercion)</li>
-<li>react to changes after assignment</li>
-</ul>
-<p>The final property change event is raised only after the value is successfully updated.</p>
+<h1 id="observable-view-models">Observable view models</h1>
+<p><code>Substrate.Core</code> provides <code>SubstrateViewModel</code> as a base for view models. Use observable properties for state that WPF bindings should refresh when values change. The core package can be used from a view-model project without taking a dependency on WPF.</p>
 
 
 
@@ -822,10 +622,10 @@ Generated code is placed in a .g.cs file — do not edit it</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

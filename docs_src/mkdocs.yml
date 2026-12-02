@@ -1,4 +1,4 @@
-﻿site_name: Substrate Docs
+site_name: Substrate Docs
 site_dir: ../docs
 markdown_extensions:
   - admonition
@@ -19,15 +19,17 @@ theme:
     accent: purple
 nav:
   - Home: index.md
-  - Features: features.md
-  - Attributes:
-      - Notify: notify.md
-      - Dependency Property: dependency-property.md
-      - Theme: theme.md
-      - IconPack: icons.md
-      - Fonts: fonts.md
-  
-site_description: Automating the boring parts of WPF development.
+  - Getting started: getting-started.md
+  - Framework:
+      - Overview: features.md
+      - Observable view models: notify.md
+      - Dependency properties: dependency-property.md
+      - Themes: theme.md
+      - Icons: icons.md
+      - Typography: fonts.md
+
+site_url: https://substratesolutions.co.uk/
+site_description: Reusable controls, themes, and MVVM building blocks for WPF.
 repo_url: https://github.com/rharrison891/Substrate
 repo_name: GitHub
 
