@@ -22,14 +22,19 @@ nav:
   - Getting started: getting-started.md
   - Framework:
       - Overview: features.md
+      - Controls and windows: controls.md
       - Observable view models: notify.md
       - Dependency properties: dependency-property.md
       - Themes: theme.md
       - Icons: icons.md
       - Typography: fonts.md
+      - Animations: animations.md
+      - Navigation: navigation.md
+      - Dependency injection: dependency-injection.md
+  - Roadmap: roadmap.md
 
 site_url: https://substratesolutions.co.uk/
-site_description: Reusable controls, themes, and MVVM building blocks for WPF.
+site_description: Native WPF controls, themes, icons, animations and MVVM navigation for .NET 10.
 repo_url: https://github.com/rharrison891/Substrate
 repo_name: GitHub
 
@@ -38,4 +43,4 @@ extra:
     - icon: fontawesome/brands/github
       link: https://github.com/rharrison891/Substrate
 copyright: >
-  © 2025 Substrate — Built with ❤️ and MkDocs.
+  © 2026 Substrate — Built with ❤️ and MkDocs.

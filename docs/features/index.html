@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Reusable controls, themes, and MVVM building blocks for WPF.">
+        <meta name="description" content="Native WPF controls, themes, icons, animations and MVVM navigation for .NET 10.">
       
       
       
@@ -16,14 +16,14 @@
         <link rel="prev" href="../getting-started/">
       
       
-        <link rel="next" href="../notify/">
+        <link rel="next" href="../controls/">
       
       
         
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
       
       
 
@@ -344,6 +344,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -361,6 +379,75 @@
 
       </a>
       
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#development-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Development architecture
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#current-milestone" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Current milestone
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../controls/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Controls and windows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -506,9 +593,120 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../animations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Animations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../navigation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Navigation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dependency-injection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dependency injection
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../roadmap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roadmap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -533,6 +731,36 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#development-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Development architecture
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#current-milestone" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Current milestone
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -556,26 +784,34 @@
 <thead>
 <tr>
 <th>Package</th>
-<th>What it provides</th>
+<th>Target</th>
+<th>Responsibility</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>Substrate.PresentationFramework</code></td>
-<td>WPF controls, window chrome, default styles, theme resources, and icons.</td>
+<td><code>Substrate.Core</code></td>
+<td>net10.0</td>
+<td>Observable objects, navigation service and ViewModel lifecycle</td>
 </tr>
 <tr>
-<td><code>Substrate.Core</code></td>
-<td>Presentation-independent building blocks for observable view models and navigation.</td>
+<td><code>Substrate.PresentationFramework</code></td>
+<td>net10.0-windows</td>
+<td>Native WPF controls, properties, window chrome, themes, icons, animations and navigation host</td>
 </tr>
 <tr>
 <td><code>Substrate.DependencyInjection</code></td>
-<td>Service registration for apps that use dependency injection.</td>
+<td>net10.0</td>
+<td>Optional Microsoft DI integration</td>
 </tr>
 </tbody>
 </table>
-<p>Use <a href="../theme/">theme resources</a> when styling a view and <a href="../icons/">named icons</a> for actions. When extending the framework, the <a href="../dependency-property/">dependency property</a> helpers and <a href="../notify/">observable view model</a> base type cover common WPF and MVVM tasks.</p>
-<p>Substrate's development tooling generates reusable framework code. Applications consume the compiled packages and can use the resulting controls directly in XAML.</p>
+<p>PresentationFramework and DependencyInjection both depend on Core; neither requires the other. The DI package currently references Microsoft.Extensions.DependencyInjection 11.0.0.</p>
+<h2 id="development-architecture">Development architecture</h2>
+<p>Roslyn-based development tools discover native WPF types and generate partial control subclasses, property extensions and default styles. Handwritten extensions coexist with generated files. The tools are not runtime dependencies and applications do not need a source generator.</p>
+<h2 id="current-milestone">Current milestone</h2>
+<p>The initial alpha has been packaged locally and exercised in a fresh WPF application, Substrate Studio. Window chrome, theme initialisation, DI and ViewModel navigation have been demonstrated outside the framework solution. Development-session results included 43 animation checks and 66 navigation checks (109 total); these are reported results, not a new test run for this documentation. Visual polish and broader integration coverage remain ongoing.</p>
+<p>See <a href="../controls/">controls</a>, <a href="../navigation/">navigation</a> and the <a href="../roadmap/">roadmap</a>.</p>
 
 
 
@@ -605,7 +841,8 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      © 2025 Substrate — Built with ❤️ and MkDocs.
+      © 2026 Substrate — Built with ❤️ and MkDocs.
+
     </div>
   
   
@@ -645,10 +882,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
       
     
   </body>

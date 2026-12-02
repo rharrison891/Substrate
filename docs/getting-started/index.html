@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Reusable controls, themes, and MVVM building blocks for WPF.">
+        <meta name="description" content="Native WPF controls, themes, icons, animations and MVVM navigation for .NET 10.">
       
       
       
@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
       
       
 
@@ -319,10 +319,65 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#open-a-substrate-window" class="md-nav__link">
+  <a href="#1-create-a-project" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Open a Substrate window
+        1. Create a project
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-create-the-shell" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Create the shell
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-add-viewmodels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Add ViewModels
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-map-viewmodels-to-views" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Map ViewModels to views
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-initialise-the-application" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Initialise the application
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-run-and-explore" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Run and explore
       
     </span>
   </a>
@@ -399,6 +454,34 @@
     
   
     Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../controls/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Controls and windows
   
 
     
@@ -552,9 +635,120 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../animations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Animations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../navigation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Navigation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dependency-injection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dependency injection
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../roadmap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roadmap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -586,10 +780,65 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#open-a-substrate-window" class="md-nav__link">
+  <a href="#1-create-a-project" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Open a Substrate window
+        1. Create a project
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-create-the-shell" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Create the shell
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-add-viewmodels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Add ViewModels
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-map-viewmodels-to-views" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Map ViewModels to views
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-initialise-the-application" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Initialise the application
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-run-and-explore" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Run and explore
       
     </span>
   </a>
@@ -617,25 +866,157 @@
 
 
 <h1 id="getting-started">Getting started</h1>
-<p>Create a <strong>WPF Application</strong> targeting <strong>.NET 10</strong> on Windows. In Visual Studio's NuGet package manager, enable <strong>Include prerelease</strong> if you're using an alpha release.</p>
-<p>Install <code>Substrate.PresentationFramework</code>. Add <code>Substrate.DependencyInjection</code> if you want to use Substrate's DI integration. The presentation package brings in <code>Substrate.Core</code> automatically.</p>
-<h2 id="open-a-substrate-window">Open a Substrate window</h2>
-<p>Add a file called <code>SubstrateDemo.xaml</code> to the project and set its <strong>Build Action</strong> to <strong>Page</strong>. This example uses a XAML-only window, so it needs no code-behind.</p>
-<div class="highlight"><pre><span></span><code><span class="nt">&lt;s:SubstrateWindow</span>
-<span class="w">    </span><span class="na">xmlns=</span><span class="s">"http://schemas.microsoft.com/winfx/2006/xaml/presentation"</span>
-<span class="w">    </span><span class="na">xmlns:s=</span><span class="s">"https://substrate.dev/wpf"</span>
-<span class="w">    </span><span class="na">Title=</span><span class="s">"Hello, Substrate"</span>
-<span class="w">    </span><span class="na">Width=</span><span class="s">"640"</span>
-<span class="w">    </span><span class="na">Height=</span><span class="s">"400"</span><span class="nt">&gt;</span>
-<span class="w">    </span><span class="nt">&lt;Grid</span><span class="w"> </span><span class="na">Margin=</span><span class="s">"24"</span><span class="nt">&gt;</span>
-<span class="w">        </span><span class="nt">&lt;TextBlock</span><span class="w"> </span><span class="na">Text=</span><span class="s">"Hello from Substrate"</span>
-<span class="w">                   </span><span class="na">HorizontalAlignment=</span><span class="s">"Center"</span>
-<span class="w">                   </span><span class="na">VerticalAlignment=</span><span class="s">"Center"</span><span class="w"> </span><span class="nt">/&gt;</span>
-<span class="w">    </span><span class="nt">&lt;/Grid&gt;</span>
+<p>Build a themed WPF application with two navigable views. No framework source checkout, generator or manual framework resource imports are required.</p>
+<h2 id="1-create-a-project">1. Create a project</h2>
+<p>Use Visual Studio with the .NET desktop development workload and .NET 10 SDK. Create a <strong>WPF Application</strong> (not WPF Application (.NET Framework)) named <code>SubstrateDemo</code>, targeting <code>net10.0-windows</code>.</p>
+<p>Install the packages from a feed containing the developer preview. In Visual Studio, select the appropriate package source and enable <strong>Include prerelease</strong>. For local development, add the folder containing the <code>.nupkg</code> files under NuGet Package Manager → Package Sources. Keep NuGet.org enabled to resolve Microsoft dependencies.</p>
+<div class="highlight"><pre><span></span><code><span class="n">dotnet</span> <span class="n">add</span> <span class="n">package</span> <span class="n">Substrate</span><span class="p">.</span><span class="n">PresentationFramework</span> <span class="p">-</span><span class="n">-version</span> <span class="n">0</span><span class="p">.</span><span class="n">1</span><span class="p">.</span><span class="n">0-alpha</span><span class="p">.</span><span class="n">1</span>
+<span class="n">dotnet</span> <span class="n">add</span> <span class="n">package</span> <span class="n">Substrate</span><span class="p">.</span><span class="n">DependencyInjection</span> <span class="p">-</span><span class="n">-version</span> <span class="n">0</span><span class="p">.</span><span class="n">1</span><span class="p">.</span><span class="n">0-alpha</span><span class="p">.</span><span class="n">1</span>
+</code></pre></div>
+<p>The second package is optional for applications not using DI. Both reference <code>Substrate.Core</code> transitively. These commands assume the selected feeds contain this version; public availability is not guaranteed by the preview source snapshot.</p>
+<h2 id="2-create-the-shell">2. Create the shell</h2>
+<p>Replace <code>MainWindow.xaml</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="nt">&lt;s:SubstrateWindow</span><span class="w"> </span><span class="na">x:Class=</span><span class="s">&quot;SubstrateDemo.MainWindow&quot;</span>
+<span class="w">    </span><span class="na">xmlns=</span><span class="s">&quot;http://schemas.microsoft.com/winfx/2006/xaml/presentation&quot;</span>
+<span class="w">    </span><span class="na">xmlns:x=</span><span class="s">&quot;http://schemas.microsoft.com/winfx/2006/xaml&quot;</span>
+<span class="w">    </span><span class="na">xmlns:s=</span><span class="s">&quot;https://substrate.dev/wpf&quot;</span>
+<span class="w">    </span><span class="na">Title=</span><span class="s">&quot;Substrate Demo&quot;</span><span class="w"> </span><span class="na">Width=</span><span class="s">&quot;800&quot;</span><span class="w"> </span><span class="na">Height=</span><span class="s">&quot;450&quot;</span>
+<span class="w">    </span><span class="na">ShowThemeSwitch=</span><span class="s">&quot;True&quot;</span>
+<span class="w">    </span><span class="na">Background=</span><span class="s">&quot;{DynamicResource Substrate.Brush.Background}&quot;</span>
+<span class="w">    </span><span class="na">Foreground=</span><span class="s">&quot;{DynamicResource Substrate.Brush.Foreground}&quot;</span><span class="nt">&gt;</span>
+<span class="w">    </span><span class="nt">&lt;DockPanel</span><span class="w"> </span><span class="na">Margin=</span><span class="s">&quot;16&quot;</span><span class="nt">&gt;</span>
+<span class="w">        </span><span class="nt">&lt;StackPanel</span><span class="w"> </span><span class="na">DockPanel.Dock=</span><span class="s">&quot;Top&quot;</span><span class="w"> </span><span class="na">Orientation=</span><span class="s">&quot;Horizontal&quot;</span><span class="w"> </span><span class="na">Margin=</span><span class="s">&quot;0,0,0,12&quot;</span><span class="nt">&gt;</span>
+<span class="w">            </span><span class="nt">&lt;s:SubstrateButton</span><span class="w"> </span><span class="na">Content=</span><span class="s">&quot;Home&quot;</span><span class="w"> </span><span class="na">Click=</span><span class="s">&quot;Home_Click&quot;</span><span class="w"> </span><span class="na">Padding=</span><span class="s">&quot;12,6&quot;</span><span class="w"> </span><span class="nt">/&gt;</span>
+<span class="w">            </span><span class="nt">&lt;s:SubstrateButton</span><span class="w"> </span><span class="na">Content=</span><span class="s">&quot;Settings&quot;</span><span class="w"> </span><span class="na">Click=</span><span class="s">&quot;Settings_Click&quot;</span><span class="w"> </span><span class="na">Padding=</span><span class="s">&quot;12,6&quot;</span><span class="w"> </span><span class="na">Margin=</span><span class="s">&quot;8,0,0,0&quot;</span><span class="w"> </span><span class="nt">/&gt;</span>
+<span class="w">            </span><span class="nt">&lt;s:SubstrateButton</span><span class="w"> </span><span class="na">Content=</span><span class="s">&quot;Back&quot;</span><span class="w"> </span><span class="na">Click=</span><span class="s">&quot;Back_Click&quot;</span><span class="w"> </span><span class="na">Padding=</span><span class="s">&quot;12,6&quot;</span><span class="w"> </span><span class="na">Margin=</span><span class="s">&quot;8,0,0,0&quot;</span><span class="w"> </span><span class="nt">/&gt;</span>
+<span class="w">        </span><span class="nt">&lt;/StackPanel&gt;</span>
+<span class="w">        </span><span class="nt">&lt;s:SubstrateNavigationHost</span><span class="w"> </span><span class="na">NavigationService=</span><span class="s">&quot;{Binding Navigation}&quot;</span>
+<span class="w">                                   </span><span class="na">Transition=</span><span class="s">&quot;FadeSlideLeft&quot;</span><span class="w"> </span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;/DockPanel&gt;</span>
 <span class="nt">&lt;/s:SubstrateWindow&gt;</span>
 </code></pre></div>
-<p>In <code>App.xaml</code>, change <code>StartupUri</code> to <code>SubstrateDemo.xaml</code> and run the app. The window uses Substrate's default style. You can keep the template's <code>MainWindow</code> for later or use a code-behind window by deriving its partial class from the same type as the XAML root.</p>
-<p>For a larger app, the DI package provides <code>AddSubstrate()</code> for registering framework services with your service collection.</p>
+<p>Replace <code>MainWindow.xaml.cs</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="k">using</span><span class="w"> </span><span class="nn">System.Windows</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">Substrate.PresentationFramework.Controls</span><span class="p">;</span>
+
+<span class="k">namespace</span><span class="w"> </span><span class="nn">SubstrateDemo</span><span class="p">;</span>
+
+<span class="k">public</span><span class="w"> </span><span class="k">partial</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">MainWindow</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">SubstrateWindow</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">private</span><span class="w"> </span><span class="k">readonly</span><span class="w"> </span><span class="n">MainViewModel</span><span class="w"> </span><span class="n">_viewModel</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="nf">MainWindow</span><span class="p">(</span><span class="n">MainViewModel</span><span class="w"> </span><span class="n">viewModel</span><span class="p">)</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="n">InitializeComponent</span><span class="p">();</span>
+<span class="w">        </span><span class="n">DataContext</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">_viewModel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">viewModel</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">private</span><span class="w"> </span><span class="k">async</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">Home_Click</span><span class="p">(</span><span class="kt">object</span><span class="w"> </span><span class="n">sender</span><span class="p">,</span><span class="w"> </span><span class="n">RoutedEventArgs</span><span class="w"> </span><span class="n">e</span><span class="p">)</span>
+<span class="w">        </span><span class="o">=&gt;</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="n">_viewModel</span><span class="p">.</span><span class="n">Navigation</span><span class="p">.</span><span class="n">NavigateToAsync</span><span class="o">&lt;</span><span class="n">HomeViewModel</span><span class="o">&gt;</span><span class="p">();</span>
+
+<span class="w">    </span><span class="k">private</span><span class="w"> </span><span class="k">async</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">Settings_Click</span><span class="p">(</span><span class="kt">object</span><span class="w"> </span><span class="n">sender</span><span class="p">,</span><span class="w"> </span><span class="n">RoutedEventArgs</span><span class="w"> </span><span class="n">e</span><span class="p">)</span>
+<span class="w">        </span><span class="o">=&gt;</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="n">_viewModel</span><span class="p">.</span><span class="n">Navigation</span><span class="p">.</span><span class="n">NavigateToAsync</span><span class="o">&lt;</span><span class="n">SettingsViewModel</span><span class="o">&gt;</span><span class="p">();</span>
+
+<span class="w">    </span><span class="k">private</span><span class="w"> </span><span class="k">async</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">Back_Click</span><span class="p">(</span><span class="kt">object</span><span class="w"> </span><span class="n">sender</span><span class="p">,</span><span class="w"> </span><span class="n">RoutedEventArgs</span><span class="w"> </span><span class="n">e</span><span class="p">)</span>
+<span class="w">        </span><span class="o">=&gt;</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="n">_viewModel</span><span class="p">.</span><span class="n">Navigation</span><span class="p">.</span><span class="n">GoBackAsync</span><span class="p">();</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>These small event handlers keep the first example focused on navigation. Production applications can use commands and handle navigation failures at the UI boundary.</p>
+<h2 id="3-add-viewmodels">3. Add ViewModels</h2>
+<p>Create <code>ViewModels.cs</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="k">using</span><span class="w"> </span><span class="nn">Substrate.Core</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">Substrate.Core.Services</span><span class="p">;</span>
+
+<span class="k">namespace</span><span class="w"> </span><span class="nn">SubstrateDemo</span><span class="p">;</span>
+
+<span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nf">MainViewModel</span><span class="p">(</span><span class="n">INavigationService</span><span class="w"> </span><span class="n">navigation</span><span class="p">)</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">SubstrateObject</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="n">INavigationService</span><span class="w"> </span><span class="n">Navigation</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">navigation</span><span class="p">;</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="n">Task</span><span class="w"> </span><span class="nf">InitializeAsync</span><span class="p">()</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">Navigation</span><span class="p">.</span><span class="n">NavigateToAsync</span><span class="o">&lt;</span><span class="n">HomeViewModel</span><span class="o">&gt;</span><span class="p">();</span>
+<span class="p">}</span>
+
+<span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">HomeViewModel</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">SubstrateViewModel</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">Message</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;Hello from Substrate!&quot;</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">SettingsViewModel</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">SubstrateViewModel</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">DisplayName</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="k">get</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">Get</span><span class="o">&lt;</span><span class="kt">string</span><span class="o">&gt;</span><span class="p">();</span>
+<span class="w">        </span><span class="k">set</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">Set</span><span class="p">(</span><span class="k">value</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="nf">SettingsViewModel</span><span class="p">()</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">DisplayName</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;Developer&quot;</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+<h2 id="4-map-viewmodels-to-views">4. Map ViewModels to views</h2>
+<p>Replace <code>App.xaml</code>. Do not retain <code>StartupUri</code>: DI will construct the main window. Implicit DataTemplates are ordinary WPF resources, not framework registration tables.</p>
+<div class="highlight"><pre><span></span><code><span class="nt">&lt;Application</span><span class="w"> </span><span class="na">x:Class=</span><span class="s">&quot;SubstrateDemo.App&quot;</span>
+<span class="w">    </span><span class="na">xmlns=</span><span class="s">&quot;http://schemas.microsoft.com/winfx/2006/xaml/presentation&quot;</span>
+<span class="w">    </span><span class="na">xmlns:x=</span><span class="s">&quot;http://schemas.microsoft.com/winfx/2006/xaml&quot;</span>
+<span class="w">    </span><span class="na">xmlns:local=</span><span class="s">&quot;clr-namespace:SubstrateDemo&quot;</span><span class="nt">&gt;</span>
+<span class="w">    </span><span class="nt">&lt;Application.Resources&gt;</span>
+<span class="w">        </span><span class="nt">&lt;DataTemplate</span><span class="w"> </span><span class="na">DataType=</span><span class="s">&quot;{x:Type local:HomeViewModel}&quot;</span><span class="nt">&gt;</span>
+<span class="w">            </span><span class="nt">&lt;TextBlock</span><span class="w"> </span><span class="na">Text=</span><span class="s">&quot;{Binding Message}&quot;</span><span class="w"> </span><span class="na">FontSize=</span><span class="s">&quot;24&quot;</span><span class="w"> </span><span class="nt">/&gt;</span>
+<span class="w">        </span><span class="nt">&lt;/DataTemplate&gt;</span>
+<span class="w">        </span><span class="nt">&lt;DataTemplate</span><span class="w"> </span><span class="na">DataType=</span><span class="s">&quot;{x:Type local:SettingsViewModel}&quot;</span><span class="nt">&gt;</span>
+<span class="w">            </span><span class="nt">&lt;StackPanel&gt;</span>
+<span class="w">                </span><span class="nt">&lt;TextBlock</span><span class="w"> </span><span class="na">Text=</span><span class="s">&quot;Display name&quot;</span><span class="w"> </span><span class="nt">/&gt;</span>
+<span class="w">                </span><span class="nt">&lt;TextBox</span><span class="w"> </span><span class="na">Text=</span><span class="s">&quot;{Binding DisplayName, UpdateSourceTrigger=PropertyChanged}&quot;</span><span class="w"> </span><span class="nt">/&gt;</span>
+<span class="w">                </span><span class="nt">&lt;TextBlock</span><span class="w"> </span><span class="na">Text=</span><span class="s">&quot;{Binding DisplayName}&quot;</span><span class="w"> </span><span class="na">Margin=</span><span class="s">&quot;0,8,0,0&quot;</span><span class="w"> </span><span class="nt">/&gt;</span>
+<span class="w">            </span><span class="nt">&lt;/StackPanel&gt;</span>
+<span class="w">        </span><span class="nt">&lt;/DataTemplate&gt;</span>
+<span class="w">    </span><span class="nt">&lt;/Application.Resources&gt;</span>
+<span class="nt">&lt;/Application&gt;</span>
+</code></pre></div>
+<h2 id="5-initialise-the-application">5. Initialise the application</h2>
+<p>Replace <code>App.xaml.cs</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="k">using</span><span class="w"> </span><span class="nn">System.Windows</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">Microsoft.Extensions.DependencyInjection</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">Substrate.DependencyInjection</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">Substrate.PresentationFramework.Themes</span><span class="p">;</span>
+
+<span class="k">namespace</span><span class="w"> </span><span class="nn">SubstrateDemo</span><span class="p">;</span>
+
+<span class="k">public</span><span class="w"> </span><span class="k">partial</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">App</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">Application</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">private</span><span class="w"> </span><span class="n">ServiceProvider</span><span class="o">?</span><span class="w"> </span><span class="n">_provider</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">protected</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="k">async</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">OnStartup</span><span class="p">(</span><span class="n">StartupEventArgs</span><span class="w"> </span><span class="n">e</span><span class="p">)</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="k">base</span><span class="p">.</span><span class="n">OnStartup</span><span class="p">(</span><span class="n">e</span><span class="p">);</span>
+<span class="w">        </span><span class="k">try</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">            </span><span class="n">ThemeManager</span><span class="p">.</span><span class="n">Initialize</span><span class="p">(</span><span class="n">Theme</span><span class="p">.</span><span class="n">Dark</span><span class="p">);</span>
+<span class="w">            </span><span class="kt">var</span><span class="w"> </span><span class="n">services</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">ServiceCollection</span><span class="p">();</span>
+<span class="w">            </span><span class="n">services</span><span class="p">.</span><span class="n">AddSubstrate</span><span class="p">();</span>
+<span class="w">            </span><span class="n">services</span><span class="p">.</span><span class="n">AddSingleton</span><span class="o">&lt;</span><span class="n">MainViewModel</span><span class="o">&gt;</span><span class="p">();</span>
+<span class="w">            </span><span class="n">services</span><span class="p">.</span><span class="n">AddSingleton</span><span class="o">&lt;</span><span class="n">MainWindow</span><span class="o">&gt;</span><span class="p">();</span>
+<span class="w">            </span><span class="n">_provider</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">services</span><span class="p">.</span><span class="n">BuildServiceProvider</span><span class="p">();</span>
+<span class="w">            </span><span class="n">MainWindow</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">_provider</span><span class="p">.</span><span class="n">GetRequiredService</span><span class="o">&lt;</span><span class="n">MainWindow</span><span class="o">&gt;</span><span class="p">();</span>
+<span class="w">            </span><span class="n">MainWindow</span><span class="p">.</span><span class="n">Show</span><span class="p">();</span>
+<span class="w">            </span><span class="k">await</span><span class="w"> </span><span class="n">_provider</span><span class="p">.</span><span class="n">GetRequiredService</span><span class="o">&lt;</span><span class="n">MainViewModel</span><span class="o">&gt;</span><span class="p">().</span><span class="n">InitializeAsync</span><span class="p">();</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="k">catch</span><span class="w"> </span><span class="p">(</span><span class="n">Exception</span><span class="w"> </span><span class="n">ex</span><span class="p">)</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">            </span><span class="n">MessageBox</span><span class="p">.</span><span class="n">Show</span><span class="p">(</span><span class="n">ex</span><span class="p">.</span><span class="n">Message</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Startup failed&quot;</span><span class="p">);</span>
+<span class="w">            </span><span class="n">Shutdown</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">protected</span><span class="w"> </span><span class="k">override</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">OnExit</span><span class="p">(</span><span class="n">ExitEventArgs</span><span class="w"> </span><span class="n">e</span><span class="p">)</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="n">_provider</span><span class="o">?.</span><span class="n">Dispose</span><span class="p">();</span>
+<span class="w">        </span><span class="k">base</span><span class="p">.</span><span class="n">OnExit</span><span class="p">(</span><span class="n">e</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<h2 id="6-run-and-explore">6. Run and explore</h2>
+<p>You should see the custom title bar, theme selector and Home view. Select Settings, edit the name, return Home and use Back to revisit the same Settings ViewModel. Change the theme in the title bar and watch dynamic resources update.</p>
+<p>If a package cannot be found, check the feed and prerelease filter. If XAML cannot resolve the window, check the presentation package and namespace. If a second window opens, remove <code>StartupUri</code>. If a ViewModel name appears instead of a view, check its implicit DataTemplate. If the palette is missing, initialise the theme before showing the window.</p>
+<p>Next: <a href="../navigation/">navigation</a>, <a href="../animations/">animations</a>, <a href="../theme/">themes</a> and <a href="../dependency-property/">custom controls</a>.</p>
 
 
 
@@ -665,7 +1046,8 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      © 2025 Substrate — Built with ❤️ and MkDocs.
+      © 2026 Substrate — Built with ❤️ and MkDocs.
+
     </div>
   
   
@@ -705,10 +1087,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
       
     
   </body>

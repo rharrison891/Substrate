@@ -1,11 +1,19 @@
 # Framework overview
 
-| Package | What it provides |
-| --- | --- |
-| `Substrate.PresentationFramework` | WPF controls, window chrome, default styles, theme resources, and icons. |
-| `Substrate.Core` | Presentation-independent building blocks for observable view models and navigation. |
-| `Substrate.DependencyInjection` | Service registration for apps that use dependency injection. |
+| Package | Target | Responsibility |
+| --- | --- | --- |
+| `Substrate.Core` | net10.0 | Observable objects, navigation service and ViewModel lifecycle |
+| `Substrate.PresentationFramework` | net10.0-windows | Native WPF controls, properties, window chrome, themes, icons, animations and navigation host |
+| `Substrate.DependencyInjection` | net10.0 | Optional Microsoft DI integration |
 
-Use [theme resources](theme.md) when styling a view and [named icons](icons.md) for actions. When extending the framework, the [dependency property](dependency-property.md) helpers and [observable view model](notify.md) base type cover common WPF and MVVM tasks.
+PresentationFramework and DependencyInjection both depend on Core; neither requires the other. The DI package currently references Microsoft.Extensions.DependencyInjection 11.0.0.
 
-Substrate's development tooling generates reusable framework code. Applications consume the compiled packages and can use the resulting controls directly in XAML.
+## Development architecture
+
+Roslyn-based development tools discover native WPF types and generate partial control subclasses, property extensions and default styles. Handwritten extensions coexist with generated files. The tools are not runtime dependencies and applications do not need a source generator.
+
+## Current milestone
+
+The initial alpha has been packaged locally and exercised in a fresh WPF application, Substrate Studio. Window chrome, theme initialisation, DI and ViewModel navigation have been demonstrated outside the framework solution. Development-session results included 43 animation checks and 66 navigation checks (109 total); these are reported results, not a new test run for this documentation. Visual polish and broader integration coverage remain ongoing.
+
+See [controls](controls.md), [navigation](navigation.md) and the [roadmap](roadmap.md).

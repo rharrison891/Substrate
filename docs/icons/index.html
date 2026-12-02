@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Reusable controls, themes, and MVVM building blocks for WPF.">
+        <meta name="description" content="Native WPF controls, themes, icons, animations and MVVM navigation for .NET 10.">
       
       
       
@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
       
       
 
@@ -363,6 +363,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../controls/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Controls and windows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../notify/" class="md-nav__link">
         
   
@@ -506,9 +534,120 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../animations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Animations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../navigation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Navigation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dependency-injection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dependency injection
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../roadmap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roadmap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -552,7 +691,18 @@
 
 
 <h1 id="icons">Icons</h1>
-<p>Substrate's icon infrastructure lets controls refer to icons by name. Use names that describe the action, such as opening or saving a file, so views can express the intent independently of the icon artwork.</p>
+<p><code>IconBlock</code> displays an icon and <code>IconButton</code> provides a clickable glyph. Both accept an <code>IconDescriptor</code> containing a code point and font family. The current providers are Segoe MDL2 Assets and embedded Material Symbols Outlined.</p>
+<div class="highlight"><pre><span></span><code><span class="nt">&lt;StackPanel</span><span class="w"> </span><span class="na">xmlns=</span><span class="s">&quot;http://schemas.microsoft.com/winfx/2006/xaml/presentation&quot;</span>
+<span class="w">    </span><span class="na">xmlns:s=</span><span class="s">&quot;https://substrate.dev/wpf&quot;</span>
+<span class="w">    </span><span class="na">xmlns:i=</span><span class="s">&quot;clr-namespace:Substrate.PresentationFramework.Icons;assembly=Substrate.PresentationFramework&quot;</span>
+<span class="w">    </span><span class="na">Orientation=</span><span class="s">&quot;Horizontal&quot;</span><span class="nt">&gt;</span>
+<span class="w">    </span><span class="nt">&lt;s:IconBlock</span><span class="w"> </span><span class="na">Icon=</span><span class="s">&quot;{i:Material Icon=Sunny}&quot;</span><span class="w"> </span><span class="na">FontSize=</span><span class="s">&quot;24&quot;</span><span class="w"> </span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;s:IconButton</span><span class="w"> </span><span class="na">Icon=</span><span class="s">&quot;{i:Mdl2 Icon=Search}&quot;</span><span class="w"> </span><span class="na">ToolTip=</span><span class="s">&quot;Search&quot;</span>
+<span class="w">                  </span><span class="na">AutomationProperties.Name=</span><span class="s">&quot;Search&quot;</span><span class="w"> </span><span class="nt">/&gt;</span>
+<span class="nt">&lt;/StackPanel&gt;</span>
+</code></pre></div>
+<p>The explicit icon namespace matches the supplied alpha source, which maps the public URI to Controls only. In C# use <code>IconFonts.Mdl2.Search</code> or <code>IconFonts.Material.Sunny</code> from <code>Substrate.PresentationFramework.Icons</code>. No manual font dictionary imports are required. IconButton's current template displays the glyph rather than arbitrary content; provide an accessible name and tooltip for icon-only actions.</p>
+<p>Semantic icon resources, independently selectable icon sets, vectors and sprite atlases are future work.</p>
 
 
 
@@ -582,7 +732,8 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      © 2025 Substrate — Built with ❤️ and MkDocs.
+      © 2026 Substrate — Built with ❤️ and MkDocs.
+
     </div>
   
   
@@ -622,10 +773,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
       
     
   </body>

@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Reusable controls, themes, and MVVM building blocks for WPF.">
+        <meta name="description" content="Native WPF controls, themes, icons, animations and MVVM navigation for .NET 10.">
       
       
       
@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
       
       
 
@@ -363,6 +363,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../controls/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Controls and windows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../notify/" class="md-nav__link">
         
   
@@ -400,6 +428,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dependency properties
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -416,6 +462,36 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#callbacks-and-metadata" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Callbacks and metadata
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -506,9 +582,120 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../animations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Animations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../navigation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Navigation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dependency-injection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dependency injection
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../roadmap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roadmap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -533,6 +720,25 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#callbacks-and-metadata" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Callbacks and metadata
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -552,7 +758,23 @@
 
 
 <h1 id="dependency-properties">Dependency properties</h1>
-<p>Substrate's property registration helpers reduce the boilerplate when defining dependency properties on WPF controls. The registered properties use the WPF property system, so they can participate in bindings, style setters, and triggers as standard WPF properties do.</p>
+<p>The registration helper uses native WPF dependency properties; WPF owns the values, bindings, styles, triggers and animations. Substrate only maintains owner/name lookup metadata.</p>
+<div class="highlight"><pre><span></span><code><span class="k">using</span><span class="w"> </span><span class="nn">System.Windows</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">Substrate.PresentationFramework.Controls</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">Substrate.PresentationFramework.Properties</span><span class="p">;</span>
+
+<span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">StatusButton</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">SubstrateButton</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">static</span><span class="w"> </span><span class="k">readonly</span><span class="w"> </span><span class="n">DependencyProperty</span><span class="w"> </span><span class="n">StatusProperty</span><span class="w"> </span><span class="o">=</span>
+<span class="w">        </span><span class="n">Property</span><span class="p">.</span><span class="n">Register</span><span class="o">&lt;</span><span class="kt">string</span><span class="p">,</span><span class="w"> </span><span class="n">StatusButton</span><span class="o">&gt;</span><span class="p">(</span><span class="n">defaultValue</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Ready&quot;</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">Status</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">Get</span><span class="o">&lt;</span><span class="kt">string</span><span class="o">&gt;</span><span class="p">();</span><span class="w"> </span><span class="k">set</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">Set</span><span class="p">(</span><span class="k">value</span><span class="p">);</span><span class="w"> </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>The <code>Property</code> suffix is removed from the registration name. Generated control bases expose protected <code>Get&lt;T&gt;()</code> and <code>Set(value)</code> helpers. For other DependencyObject subclasses use <code>Property.Get&lt;T&gt;(this)</code> and <code>Property.Set(this, value)</code>.</p>
+<h2 id="callbacks-and-metadata">Callbacks and metadata</h2>
+<p><code>Register</code> accepts <code>changed</code>, <code>coerce</code>, <code>validate</code> and <code>FrameworkPropertyMetadataOptions</code> flags. Alternatively use <code>callbacks: PropertyCallbacks.Changed</code> (from <code>Substrate.Core</code>) with an instance method <code>void OnStatusChanged(string oldValue, string newValue)</code>. Coercion uses <code>T OnStatusCoerce(T value)</code>; validation uses <code>static bool OnStatusValidate(T value)</code>. Do not supply the same callback twice. <code>Changing</code> is for observable properties, not WPF dependency properties.</p>
+<p>For read-only properties use <code>RegisterReadOnly&lt;T, TOwner&gt;</code>, keep the returned <code>DependencyPropertyKey</code> private and expose only its <code>DependencyProperty</code>. Update via the key. Use native <code>SetCurrentValue</code> when preserving an existing binding or value source is important.</p>
 
 
 
@@ -582,7 +804,8 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      © 2025 Substrate — Built with ❤️ and MkDocs.
+      © 2026 Substrate — Built with ❤️ and MkDocs.
+
     </div>
   
   
@@ -622,10 +845,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
       
     
   </body>

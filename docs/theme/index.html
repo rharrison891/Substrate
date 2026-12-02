@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Reusable controls, themes, and MVVM building blocks for WPF.">
+        <meta name="description" content="Native WPF controls, themes, icons, animations and MVVM navigation for .NET 10.">
       
       
       
@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
       
       
 
@@ -363,6 +363,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../controls/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Controls and windows
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../notify/" class="md-nav__link">
         
   
@@ -428,6 +456,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Themes
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -444,6 +490,47 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#theme-aware-xaml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Theme-aware XAML
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#custom-palettes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Custom palettes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -506,9 +593,120 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../animations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Animations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../navigation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Navigation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dependency-injection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dependency injection
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../roadmap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roadmap
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -533,6 +731,36 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#theme-aware-xaml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Theme-aware XAML
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#custom-palettes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Custom palettes
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -552,7 +780,33 @@
 
 
 <h1 id="themes">Themes</h1>
-<p>Substrate controls pick up their default styles through WPF. Start with those styles when building a view, then reference theme resources with WPF's <code>DynamicResource</code> markup extension for colours that should follow the active theme.</p>
+<p>Seven palettes ship with the framework: Default, Light, Dark, Spring, Summer, Autumn and Winter.</p>
+<div class="highlight"><pre><span></span><code><span class="k">using</span><span class="w"> </span><span class="nn">Substrate.PresentationFramework.Themes</span><span class="p">;</span>
+
+<span class="n">ThemeManager</span><span class="p">.</span><span class="n">Initialize</span><span class="p">(</span><span class="n">Theme</span><span class="p">.</span><span class="n">Dark</span><span class="p">);</span><span class="w"> </span><span class="c1">// during application startup</span>
+<span class="n">ThemeManager</span><span class="p">.</span><span class="n">Apply</span><span class="p">(</span><span class="n">Theme</span><span class="p">.</span><span class="n">Summer</span><span class="p">);</span><span class="w">    </span><span class="c1">// later, on the UI thread</span>
+</code></pre></div>
+<p><code>ThemeManager</code> replaces its own merged dictionary, leaving unrelated application dictionaries in place. <code>Themes</code> exposes the registered collection; <code>CurrentTheme</code> and <code>ThemeChanged</code> provide current state and change notification. <code>Reset()</code> restores Default. Unsubscribe from the static event when a listener is no longer needed.</p>
+<h2 id="theme-aware-xaml">Theme-aware XAML</h2>
+<div class="highlight"><pre><span></span><code><span class="nt">&lt;Border</span><span class="w"> </span><span class="na">xmlns=</span><span class="s">&quot;http://schemas.microsoft.com/winfx/2006/xaml/presentation&quot;</span>
+<span class="w">        </span><span class="na">Background=</span><span class="s">&quot;{DynamicResource Substrate.Brush.Surface}&quot;</span>
+<span class="w">        </span><span class="na">BorderBrush=</span><span class="s">&quot;{DynamicResource Substrate.Brush.Border}&quot;</span>
+<span class="w">        </span><span class="na">BorderThickness=</span><span class="s">&quot;1&quot;</span>
+<span class="w">        </span><span class="na">CornerRadius=</span><span class="s">&quot;{DynamicResource Substrate.CornerRadius}&quot;</span>
+<span class="w">        </span><span class="na">Padding=</span><span class="s">&quot;{DynamicResource Substrate.Spacing.Large}&quot;</span><span class="nt">&gt;</span>
+<span class="w">    </span><span class="nt">&lt;TextBlock</span><span class="w"> </span><span class="na">Text=</span><span class="s">&quot;Theme-aware content&quot;</span>
+<span class="w">               </span><span class="na">Foreground=</span><span class="s">&quot;{DynamicResource Substrate.Brush.Foreground}&quot;</span><span class="w"> </span><span class="nt">/&gt;</span>
+<span class="nt">&lt;/Border&gt;</span>
+</code></pre></div>
+<p>Both <code>Substrate.Color.*</code> and <code>Substrate.Brush.*</code> keys are provided for Primary, Secondary, Accent, Background, Surface, Foreground, MutedForeground, Border, Hover, Pressed, Selection, SelectionForeground, Focus, Disabled, DisabledForeground, Success, Warning, Error and Information. Shared spacing, corner radius and typography keys are also available.</p>
+<h2 id="custom-palettes">Custom palettes</h2>
+<p>Create a WPF ResourceDictionary with the same resource keys and types as a built-in palette. Include optional metadata keys <code>Theme.DisplayName</code>, <code>Theme.Description</code>, <code>Theme.Author</code> and <code>Theme.Icon</code> (an IconDescriptor). Register a unique name and a dictionary URI on the application UI thread:</p>
+<div class="highlight"><pre><span></span><code><span class="kt">var</span><span class="w"> </span><span class="n">theme</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Theme</span><span class="p">(</span><span class="s">&quot;Ocean&quot;</span><span class="p">,</span><span class="w"> </span><span class="k">new</span><span class="w"> </span><span class="n">Uri</span><span class="p">(</span>
+<span class="w">    </span><span class="s">&quot;pack://application:,,,/SubstrateDemo;component/Themes/Ocean.xaml&quot;</span><span class="p">));</span>
+<span class="n">ThemeManager</span><span class="p">.</span><span class="n">Register</span><span class="p">(</span><span class="n">theme</span><span class="p">);</span>
+<span class="n">ThemeManager</span><span class="p">.</span><span class="n">Apply</span><span class="p">(</span><span class="n">theme</span><span class="p">);</span>
+</code></pre></div>
+<p>Use your actual assembly name and dictionary path. The title bar selector uses registered theme metadata. Animated palette transitions are planned, not part of the current alpha.</p>
 
 
 
@@ -582,7 +836,8 @@
       <div class="md-copyright">
   
     <div class="md-copyright__highlight">
-      © 2025 Substrate — Built with ❤️ and MkDocs.
+      © 2026 Substrate — Built with ❤️ and MkDocs.
+
     </div>
   
   
@@ -622,10 +877,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
       
     
   </body>
