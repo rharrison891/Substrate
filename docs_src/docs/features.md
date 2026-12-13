@@ -1,19 +1,22 @@
 # Framework overview
 
-| Package | Target | Responsibility |
-| --- | --- | --- |
-| `Substrate.Core` | net10.0 | Observable objects, navigation service and ViewModel lifecycle |
-| `Substrate.PresentationFramework` | net10.0-windows | Native WPF controls, properties, window chrome, themes, icons, animations and navigation host |
-| `Substrate.DependencyInjection` | net10.0 | Optional Microsoft DI integration |
+Substrate Preview.2 is distributed in four NuGet packages. Install only the parts your application needs.
 
-PresentationFramework and DependencyInjection both depend on Core; neither requires the other. The DI package currently references Microsoft.Extensions.DependencyInjection 11.0.0.
+| Package | Responsibility |
+| --- | --- |
+| [Substrate.Core](https://www.nuget.org/packages/Substrate.Core) | Observable objects, commands, navigation and ViewModel lifecycle |
+| [Substrate.PresentationFramework](https://www.nuget.org/packages/Substrate.PresentationFramework) | Native WPF controls, property helpers, themes, icons, window chrome, overlays and animation |
+| [Substrate.DependencyInjection](https://www.nuget.org/packages/Substrate.DependencyInjection) | Optional Microsoft DI integration |
+| [Substrate.DeveloperTools](https://www.nuget.org/packages/Substrate.DeveloperTools) | Extensible in-application developer console |
 
-## Development architecture
+Core and DI target .NET 10; WPF applications target `net10.0-windows` with `UseWPF` enabled. PresentationFramework and DeveloperTools are Windows-specific.
 
-Roslyn-based development tools discover native WPF types and generate partial control subclasses, property extensions and default styles. Handwritten extensions coexist with generated files. The tools are not runtime dependencies and applications do not need a source generator.
+## Native by design
 
-## Current milestone
+The framework's external Roslyn development tools generate partial subclasses of native WPF controls and default styles. Consumers use compiled packages, not the generator. WPF retains ownership of dependency property values, bindings, templates and event dispatch. Native controls can be mixed with Substrate controls.
 
-The initial alpha has been packaged locally and exercised in a fresh WPF application, Substrate Studio. Window chrome, theme initialisation, DI and ViewModel navigation have been demonstrated outside the framework solution. Development-session results included 43 animation checks and 66 navigation checks (109 total); these are reported results, not a new test run for this documentation. Visual polish and broader integration coverage remain ongoing.
+## Release and licensing
 
-See [controls](controls.md), [navigation](navigation.md) and the [roadmap](roadmap.md).
+Preview.2 is a prerelease distributed under MIT. Embedded Material Symbols fonts are distributed under Apache 2.0, with notices included in the presentation package. The preview is not a promise of stable APIs or exhaustive visual and accessibility coverage.
+
+[Install the framework](getting-started.md) or explore [developer tools](developer-tools.md).

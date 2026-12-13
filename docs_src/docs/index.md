@@ -1,23 +1,30 @@
-# Build more. Configure less.
+# Solid foundations for WPF development
 
-Substrate is a modular framework for Windows desktop applications built with WPF and .NET 10. It combines native control extensions, observable properties, themes, icons, awaitable animations and ViewModel-first navigation in prebuilt NuGet packages.
+![Substrate layered S](images/SubstrateNew.png){ width="180" }
 
-!!! info "Developer preview · 0.1.0-alpha.1"
-    Substrate is under active development. APIs and visual styles may change between alpha releases. The current milestone has been exercised in an independent WPF consumer, Substrate Studio, using local NuGet packages.
+**Build more. Configure less.**
+
+Substrate is an MIT-licensed, modular framework for Windows desktop applications built with native WPF and .NET 10. Start with familiar XAML and C#, then add themed controls, observable state, commands, navigation and developer tooling as your application grows.
+
+!!! info "Available now · 0.1.0-preview.2"
+    All four packages are available on NuGet. This is a prerelease: APIs and visual styles may change before a stable release.
 
 [Get started](getting-started.md){ .md-button .md-button--primary }
-[Explore the framework](features.md){ .md-button }
+[View on NuGet](https://www.nuget.org/packages/Substrate.PresentationFramework){ .md-button }
 
-## Designed for ordinary WPF
+## Native WPF. Less infrastructure.
 
-Use familiar bindings, dependency properties, commands and DataTemplates. Substrate handles default style discovery and resource loading; applications do not need to run the framework generator or manually merge its dictionaries.
+- **Build your interface:** [native controls and windows](controls.md), modern editors, [themes](theme.md) and [icons](icons.md).
+- **Build your logic:** [observable properties](notify.md), [commands](commands.md) and concise [dependency property registration](dependency-property.md).
+- **Build your application:** [navigation](navigation.md), [dependency injection](dependency-injection.md) and [animations](animations.md).
+- **Inspect your application:** [overlays and developer tools](developer-tools.md).
 
-## A foundation for desktop applications
+Use ordinary WPF bindings, styles and data templates. No consumer source generator or manual import of framework control dictionaries is required.
 
-- [Native controls and window chrome](controls.md)
-- [Observable state](notify.md) and [dependency properties](dependency-property.md)
-- [Seven built-in themes](theme.md) and [font icons](icons.md)
-- [Awaitable animations](animations.md) and [MVVM navigation](navigation.md)
-- Optional [dependency injection](dependency-injection.md)
+## Install in your WPF project
 
-See the [roadmap](roadmap.md) for the next development milestones.
+```powershell
+dotnet add package Substrate.PresentationFramework --version 0.1.0-preview.2
+```
+
+Explore the [four packages](features.md) and the [roadmap](roadmap.md).

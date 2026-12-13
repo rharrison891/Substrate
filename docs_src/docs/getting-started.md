@@ -6,14 +6,14 @@ Build a themed WPF application with two navigable views. No framework source che
 
 Use Visual Studio with the .NET desktop development workload and .NET 10 SDK. Create a **WPF Application** (not WPF Application (.NET Framework)) named `SubstrateDemo`, targeting `net10.0-windows`.
 
-Install the packages from a feed containing the developer preview. In Visual Studio, select the appropriate package source and enable **Include prerelease**. For local development, add the folder containing the `.nupkg` files under NuGet Package Manager → Package Sources. Keep NuGet.org enabled to resolve Microsoft dependencies.
+Install from NuGet.org. In Visual Studio, select nuget.org and enable **Include prerelease**.
 
 ```powershell
-dotnet add package Substrate.PresentationFramework --version 0.1.0-alpha.1
-dotnet add package Substrate.DependencyInjection --version 0.1.0-alpha.1
+dotnet add package Substrate.PresentationFramework --version 0.1.0-preview.2
+dotnet add package Substrate.DependencyInjection --version 0.1.0-preview.2
 ```
 
-The second package is optional for applications not using DI. Both reference `Substrate.Core` transitively. These commands assume the selected feeds contain this version; public availability is not guaranteed by the preview source snapshot.
+The second package is used by this tutorial and is optional for applications not using DI. Both reference `Substrate.Core` transitively.
 
 ## 2. Create the shell
 
@@ -143,6 +143,7 @@ namespace SubstrateDemo;
 public partial class App : Application
 {
     private ServiceProvider? _provider;
+    private IServiceScope? _scope;
 
     protected override async void OnStartup(StartupEventArgs e)
     {
@@ -155,9 +156,10 @@ public partial class App : Application
             services.AddSingleton<MainViewModel>();
             services.AddSingleton<MainWindow>();
             _provider = services.BuildServiceProvider();
-            MainWindow = _provider.GetRequiredService<MainWindow>();
+            _scope = _provider.CreateScope();
+            MainWindow = _scope.ServiceProvider.GetRequiredService<MainWindow>();
             MainWindow.Show();
-            await _provider.GetRequiredService<MainViewModel>().InitializeAsync();
+            await _scope.ServiceProvider.GetRequiredService<MainViewModel>().InitializeAsync();
         }
         catch (Exception ex)
         {
@@ -168,6 +170,7 @@ public partial class App : Application
 
     protected override void OnExit(ExitEventArgs e)
     {
+        _scope?.Dispose();
         _provider?.Dispose();
         base.OnExit(e);
     }

@@ -39,6 +39,6 @@ History retains ViewModel instances and parameter references. Back and Forward r
 
 ## Presentation
 
-Transitions: None, Fade, SlideLeft/Right/Up/Down, FadeSlideLeft/Right/Up/Down and Zoom. Duration applies per outgoing/incoming phase. The host attaches as a presenter; use one attached host per service and separate service instances for independent regions. Navigation is intended for a single owning thread. ViewModel disposal and scoped lifetime management are not yet defined by the framework.
+Transitions: None, Fade, SlideLeft/Right/Up/Down, FadeSlideLeft/Right/Up/Down and Zoom. Duration applies per outgoing/incoming phase. The host attaches as a presenter; use one attached host per service and separate service instances for independent regions. Navigation is intended for a single owning thread. Use separate navigation services per independent host and manage externally created ViewModel lifetimes explicitly. See [dependency injection](dependency-injection.md) for scoped registration.
 
 Use `new NavigationService()` for parameterless ViewModels without DI, or [register the DI integration](dependency-injection.md) for constructor dependencies. See the complete [Getting started](getting-started.md) example.

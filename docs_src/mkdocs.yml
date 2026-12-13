@@ -1,4 +1,4 @@
-site_name: Substrate Docs
+site_name: Substrate
 site_dir: ../docs
 markdown_extensions:
   - admonition
@@ -13,6 +13,11 @@ markdown_extensions:
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
 theme:
   name: material
+  logo: images/SubstrateNew.png
+  favicon: images/SubstrateNew.png
+  features:
+    - navigation.top
+    - content.code.copy
   palette:
     scheme: slate
     primary: black
@@ -24,6 +29,7 @@ nav:
       - Overview: features.md
       - Controls and windows: controls.md
       - Observable view models: notify.md
+      - Commands: commands.md
       - Dependency properties: dependency-property.md
       - Themes: theme.md
       - Icons: icons.md
@@ -31,16 +37,17 @@ nav:
       - Animations: animations.md
       - Navigation: navigation.md
       - Dependency injection: dependency-injection.md
+      - Overlays and developer tools: developer-tools.md
   - Roadmap: roadmap.md
 
 site_url: https://substratesolutions.co.uk/
-site_description: Native WPF controls, themes, icons, animations and MVVM navigation for .NET 10.
-repo_url: https://github.com/rharrison891/Substrate
+site_description: An open-source WPF application framework for .NET 10.
+repo_url: https://github.com/rharrison891/Substrate.PresentationFramework
 repo_name: GitHub
 
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/rharrison891/Substrate
+      link: https://github.com/rharrison891/Substrate.PresentationFramework
 copyright: >
   © 2026 Substrate — Built with ❤️ and MkDocs.

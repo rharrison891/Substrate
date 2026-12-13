@@ -6,7 +6,7 @@ Seven palettes ship with the framework: Default, Light, Dark, Spring, Summer, Au
 using Substrate.PresentationFramework.Themes;
 
 ThemeManager.Initialize(Theme.Dark); // during application startup
-ThemeManager.Apply(Theme.Summer);    // later, on the UI thread
+ThemeManager.Apply("Summer");    // later, on the UI thread
 ```
 
 `ThemeManager` replaces its own merged dictionary, leaving unrelated application dictionaries in place. `Themes` exposes the registered collection; `CurrentTheme` and `ThemeChanged` provide current state and change notification. `Reset()` restores Default. Unsubscribe from the static event when a listener is no longer needed.
@@ -35,7 +35,7 @@ Create a WPF ResourceDictionary with the same resource keys and types as a built
 var theme = new Theme("Ocean", new Uri(
     "pack://application:,,,/SubstrateDemo;component/Themes/Ocean.xaml"));
 ThemeManager.Register(theme);
-ThemeManager.Apply(theme);
+ThemeManager.Apply("Ocean");
 ```
 
-Use your actual assembly name and dictionary path. The title bar selector uses registered theme metadata. Animated palette transitions are planned, not part of the current alpha.
+Use your actual assembly name and dictionary path. The title bar selector uses registered theme metadata. Animated palette transitions are planned, not part of the current preview.
