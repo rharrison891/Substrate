@@ -92,7 +92,7 @@ Install the optional tools package with a Debug-only reference if you want to om
 
 ```xml
 <ItemGroup Condition="'$(Configuration)' == 'Debug'">
-    <PackageReference Include="Substrate.DeveloperTools" Version="0.1.0-preview.2" />
+    <PackageReference Include="Substrate.DeveloperTools" Version="{{ current }}" />
 </ItemGroup>
 ```
 

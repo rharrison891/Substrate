@@ -1,6 +1,6 @@
 # Framework overview
 
-Substrate Preview.2 is distributed in four NuGet packages. Install only the parts your application needs.
+Substrate {{ current }} is distributed in four NuGet packages. Install only the parts your application needs.
 
 | Package | Responsibility |
 | --- | --- |
@@ -17,6 +17,6 @@ The framework's external Roslyn development tools generate partial subclasses of
 
 ## Release and licensing
 
-Preview.2 is a prerelease distributed under MIT. Embedded Material Symbols fonts are distributed under Apache 2.0, with notices included in the presentation package. The preview is not a promise of stable APIs or exhaustive visual and accessibility coverage.
+{{ current }} is a prerelease distributed under MIT. Embedded Material Symbols fonts are distributed under Apache 2.0, with notices included in the presentation package. The preview is not a promise of stable APIs or exhaustive visual and accessibility coverage.
 
 [Install the framework](getting-started.md) or explore [developer tools](developer-tools.md).

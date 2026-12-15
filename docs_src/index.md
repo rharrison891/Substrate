@@ -1,30 +1,26 @@
-# Solid foundations for WPF development
+# WPF development guides
 
-![Substrate layered S](images/SubstrateNew.png){ width="180" }
+Go from a blank Window to a working .NET 10 desktop application. Choose a starting point based on what you want to build.
 
-**Build more. Configure less.**
+## Generate a ViewModel with Kitten
 
-Substrate is an MIT-licensed, modular framework for Windows desktop applications built with native WPF and .NET 10. Start with familiar XAML and C#, then add themed controls, observable state, commands, navigation and developer tooling as your application grows.
+Bind two text boxes, add a computed full name and handle a button asynchronously. Start with native WPF controls and a single package.
 
-!!! info "Available now · 0.1.0-preview.2"
-    All four packages are available on NuGet. This is a prerelease: APIs and visual styles may change before a stable release.
+[Kitten quick start](kitten.md){ .md-button .md-button--primary }
+[More examples](examples.md){ .md-button }
 
-[Get started](getting-started.md){ .md-button .md-button--primary }
-[View on NuGet](https://www.nuget.org/packages/Substrate.PresentationFramework){ .md-button }
+**Kitten.V {{ kitten }} · {{ status }}** — [Check release notes](releases.md) before installing.
 
-## Native WPF. Less infrastructure.
+## Build a themed application with Substrate
 
-- **Build your interface:** [native controls and windows](controls.md), modern editors, [themes](theme.md) and [icons](icons.md).
-- **Build your logic:** [observable properties](notify.md), [commands](commands.md) and concise [dependency property registration](dependency-property.md).
-- **Build your application:** [navigation](navigation.md), [dependency injection](dependency-injection.md) and [animations](animations.md).
-- **Inspect your application:** [overlays and developer tools](developer-tools.md).
+Create a window with navigation, a theme switch and two views. Or go straight to [observable properties](notify.md), [commands](commands.md) or [controls](controls.md).
 
-Use ordinary WPF bindings, styles and data templates. No consumer source generator or manual import of framework control dictionaries is required.
+[Install Substrate](getting-started.md){ .md-button .md-button--primary }
+[Compare packages](features.md){ .md-button }
 
-## Install in your WPF project
+## Find help
 
-```powershell
-dotnet add package Substrate.PresentationFramework --version 0.1.0-preview.2
-```
+Check [known limitations](limitations.md) and [troubleshooting](troubleshooting.md). For the previous framework release, see [Preview.2](preview-2.md).
 
-Explore the [four packages](features.md) and the [roadmap](roadmap.md).
+
+For feedback, bug reports and licensing enquiries, email [substratewpf@gmail.com](mailto:substratewpf@gmail.com). Follow [@SubstrateWPF on X](https://x.com/SubstrateWPF) or visit [Substrate Solutions](https://substratesolutions.co.uk/).

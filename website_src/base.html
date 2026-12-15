@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title }} · Substrate Solutions</title>
+<meta name="description" content="{{ description }}">
+<link rel="canonical" href="https://substratesolutions.co.uk{{ route }}">
+<link rel="icon" href="/images/SubstrateNew.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script defer src="/assets/site.js"></script>
+</head>
+<body class="{{ product }}">
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="/"><img src="/images/SubstrateNew.png" width="44" height="45" alt="">Substrate Solutions</a>
+<nav aria-label="Main">
+{% for href,label in [('/kitten/','Kitten'),('/substrate/','Substrate'),('/licensing/','Licensing'),('/contact/','Contact'),('/documentation/','Documentation')] %}
+<a href="{{ href }}" {% if route==href %}aria-current="page"{% endif %}>{{ label }}{% if loop.last %} <span aria-hidden="true">↗</span>{% endif %}</a>
+{% endfor %}
+</nav></div></header>
+<main id="main">{% block content %}{% endblock %}</main>
+<footer><div class="wrap bar"><small>© 2026 <a href="https://substratesolutions.co.uk/">Substrate Solutions</a></small><nav aria-label="Footer"><a href="/documentation/releases/">Release notes</a><a href="/licensing/">Licensing</a><a href="/contact/">Contact</a><a href="mailto:substratewpf@gmail.com">substratewpf@gmail.com</a><a href="https://x.com/SubstrateWPF">X @SubstrateWPF</a><a href="{{ github }}">GitHub ↗</a></nav></div></footer>
+</body></html>

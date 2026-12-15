@@ -1,6 +1,8 @@
-site_name: Substrate
+site_name: Substrate Solutions Docs
+hooks: [scripts/release.py]
+extra_css: [site.css]
 docs_dir: docs_src
-site_dir: docs
+site_dir: .build/documentation
 markdown_extensions:
   - admonition
   - pymdownx.details
@@ -14,6 +16,8 @@ markdown_extensions:
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
 theme:
   name: material
+  custom_dir: overrides
+  font: false
   logo: images/SubstrateNew.png
   favicon: images/SubstrateNew.png
   features:
@@ -24,9 +28,11 @@ theme:
     primary: black
     accent: purple
 nav:
-  - Home: index.md
-  - Getting started: getting-started.md
-  - Framework:
+  - Documentation: index.md
+  - Kitten:
+      - Quick start: kitten.md
+  - Substrate:
+      - Getting started: getting-started.md
       - Overview: features.md
       - Controls and windows: controls.md
       - Observable view models: notify.md
@@ -39,16 +45,31 @@ nav:
       - Navigation: navigation.md
       - Dependency injection: dependency-injection.md
       - Overlays and developer tools: developer-tools.md
-  - Roadmap: roadmap.md
+  - Tutorials and examples: examples.md
+  - Releases:
+      - Release notes: releases.md
+      - Substrate Preview.2: preview-2.md
+      - Roadmap: roadmap.md
+  - Troubleshooting: troubleshooting.md
+  - Known limitations: limitations.md
 
-site_url: https://substratesolutions.co.uk/
-site_description: An open-source WPF application framework for .NET 10.
+site_url: https://substratesolutions.co.uk/documentation/
+site_description: Guides for Kitten.V and Substrate on .NET 10 WPF.
 repo_url: https://github.com/rharrison891/Substrate.PresentationFramework
 repo_name: GitHub
 
 extra:
+  homepage: /
   social:
+    - icon: material/email
+      link: mailto:substratewpf@gmail.com
+      name: Email Substrate Solutions
+    - icon: fontawesome/brands/x-twitter
+      link: https://x.com/SubstrateWPF
+      name: SubstrateWPF on X
+    - icon: material/web
+      link: https://substratesolutions.co.uk/
+      name: Substrate Solutions website
     - icon: fontawesome/brands/github
       link: https://github.com/rharrison891/Substrate.PresentationFramework
-copyright: >
-  © 2026 Substrate — Built with ❤️ and MkDocs.
+copyright: Copyright 2026 Substrate Solutions

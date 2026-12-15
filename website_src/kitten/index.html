@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="intro"><div class="wrap"><div class="kicker">Kitten.V · {{ kitten }} · {{ status }}</div>
+<h1>Kitten <em>for WPF</em></h1>
+<p>Start with XAML. Grow into MVVM. Stay in control.</p>
+<p>Describe your interface in XAML and write behaviour in C#. Kitten’s Roslyn incremental source generator supplies the ViewModel, properties and commands that connect them.</p>
+<div class="actions"><a class="button" href="/documentation/kitten/">Build your first app →</a><a href="/documentation/limitations/">Preview limitations →</a></div></div></section>
+<section><div class="wrap read">
+<h2>One package. An ordinary Window.</h2>
+<p>Start with a standard C# WPF project on Windows targeting .NET 10. Kitten.V pulls in Substrate.Core {{ substrate }} automatically. Keep your native controls.</p>
+{{ code(install, 'powershell', 'dotnet add package Kitten.V --version "[' ~ kitten ~ ']"') }}
+<p>Bind the Window to its own ViewModel property. Kitten supplies that property and a nested ViewModelType.</p>
+{{ code('MainWindow.xaml · Window attribute','xml','DataContext="{Binding ViewModel,\n                      RelativeSource={RelativeSource Self}}"') }}
+<h3>Save XAML to generate properties</h3>
+{{ code('Inside a StackPanel','xml','<TextBox Text="{Binding FirstName,\n                        UpdateSourceTrigger=PropertyChanged}" />\n<TextBox Text="{Binding LastName,\n                        UpdateSourceTrigger=PropertyChanged}" />\n<TextBlock Text="{Binding FullName, Mode=OneWay}" />') }}
+<p>TextBox.Text tells Kitten to infer strings. Save the XAML Page to refresh completion for the observable properties. The one-way binding displays FullName, but only you know how the names should be combined.</p>
+</div></section>
+<section><div class="wrap read"><h2>Take over one property</h2>
+<p>Add this partial class inside MainWindow. Your getter replaces the generated FullName property.</p>
+{{ code('MainWindow.xaml.cs','csharp','public partial class ViewModelType : Substrate.Core.SubstrateObject\n{\n    public string FullName => $"{FirstName} {LastName}";\n}') }}
+<p>Kitten withdraws its property and registers FullNameProperty with FirstName and LastName as sources. Changing either raises a notification for FullName. Your getter computes the value when WPF reads it.</p>
+<h3>Give a button something to do</h3>
+{{ code('MainWindow.xaml','xml','<Button Content="Save"\n        Command="{Binding SaveCommand}"\n        CommandParameter="{Binding FullName}" />') }}
+{{ code('Inside ViewModelType','csharp','private async Task OnSave(string? fullname)\n{\n    await Task.Delay(1000);\n    MessageBox.Show($"Hello {fullname}");\n}') }}
+<p>Kitten generates a typed asynchronous SaveCommand. WPF passes the current full name to your handler. This example shows a greeting after a delay. Replace the body with your save operation.</p>
+</div></section>
+<section><div class="wrap"><h2>Grow beyond a single form</h2><div class="grid">
+<article><h3>Lists and templates</h3>Bind ItemsSource to Customers. Kitten uses the collection’s item type for selection and the DataTemplate’s binding context.</article>
+<article><h3>Your own models</h3>Declare your own ViewModel property and partial model. Initialise nested objects before binding to paths such as Address.City.</article>
+<article><h3>Custom controls</h3>A TemplateBinding to Title inside a typed ControlTemplate can supply evidence for a dependency property on your partial control.</article>
+</div><p>Add <a href="/substrate/">Substrate.PresentationFramework</a> for themes and event commands. Static inference has limits around converters, runtime resources and dynamic contexts.</p>
+<a href="/documentation/examples/">Explore more examples →</a></div></section>
+{% endblock %}

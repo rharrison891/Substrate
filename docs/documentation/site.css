@@ -1,0 +1,20 @@
+[data-md-color-scheme=slate]{
+ --md-default-bg-color:#10111b;
+ --md-default-fg-color:#dedfee;
+ --md-default-fg-color--light:#f6f6ff;
+ --md-primary-fg-color:#0b0c13;
+ --md-accent-fg-color:#58eafa;
+ --md-typeset-a-color:#c49aff;
+ --md-code-bg-color:#090a11;
+ --md-code-fg-color:#eef0ff;
+ font-family:"Segoe UI",Arial,sans-serif
+}
+.company{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.2rem;padding:.6rem;background:#141521;border-bottom:1px solid #333447;font-size:.75rem}
+.company a:first-child{color:#56e6f7}
+.company a:nth-child(2){color:#c49aff}
+.company a:hover{text-decoration:underline}
+.md-typeset h1,.md-typeset h2{font-weight:650;letter-spacing:-.035em}
+.md-typeset .md-button--primary{background:#c49aff;border-color:#c49aff;color:#121322}
+.md-typeset pre>code{border:1px solid #333447;border-radius:8px}
+.md-logo img{filter:brightness(1.65)}
+.md-typeset a:focus-visible,.company a:focus-visible{outline:2px solid #56e6f7}

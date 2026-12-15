@@ -1,30 +1,71 @@
 <Solution>
   <Folder Name="/Site/">
     <File Path="README.md" />
+    <File Path="LAUNCH-READINESS.md" />
     <File Path="LICENSE.txt" />
     <File Path="mkdocs.yml" />
     <File Path="requirements.txt" />
+    <File Path="versions.json" />
   </Folder>
   <Folder Name="/docs_src/">
     <File Path="docs_src/animations.md" />
-    <File Path="docs_src/CNAME" />
     <File Path="docs_src/commands.md" />
     <File Path="docs_src/controls.md" />
     <File Path="docs_src/dependency-injection.md" />
     <File Path="docs_src/dependency-property.md" />
     <File Path="docs_src/developer-tools.md" />
+    <File Path="docs_src/examples.md" />
     <File Path="docs_src/features.md" />
     <File Path="docs_src/fonts.md" />
     <File Path="docs_src/getting-started.md" />
     <File Path="docs_src/icons.md" />
     <File Path="docs_src/index.md" />
+    <File Path="docs_src/kitten.md" />
+    <File Path="docs_src/limitations.md" />
     <File Path="docs_src/navigation.md" />
     <File Path="docs_src/notify.md" />
+    <File Path="docs_src/preview-2.md" />
+    <File Path="docs_src/releases.md" />
     <File Path="docs_src/roadmap.md" />
+    <File Path="docs_src/site.css" />
     <File Path="docs_src/theme.md" />
+    <File Path="docs_src/troubleshooting.md" />
   </Folder>
   <Folder Name="/docs_src/images/">
     <File Path="docs_src/images/Substrate200.png" />
     <File Path="docs_src/images/SubstrateNew.png" />
+  </Folder>
+  <Folder Name="/website_src/assets/">
+    <File Path="website_src/assets/site.css" />
+    <File Path="website_src/assets/site.js" />
+    <File Path="website_src/assets/stack.svg" />
+  </Folder>
+  <Folder Name="/website_src/">
+    <File Path="website_src/base.html" />
+    <File Path="website_src/CNAME" />
+    <File Path="website_src/index.html" />
+  </Folder>
+  <Folder Name="/website_src/contact/">
+    <File Path="website_src/contact/index.html" />
+  </Folder>
+  <Folder Name="/website_src/kitten/">
+    <File Path="website_src/kitten/index.html" />
+  </Folder>
+  <Folder Name="/website_src/licensing/">
+    <File Path="website_src/licensing/index.html" />
+    <File Path="website_src/licensing/kitten.txt" />
+    <File Path="website_src/licensing/substrate.txt" />
+  </Folder>
+  <Folder Name="/website_src/substrate/">
+    <File Path="website_src/substrate/index.html" />
+  </Folder>
+  <Folder Name="/scripts/">
+    <File Path="scripts/build.ps1" />
+    <File Path="scripts/build.py" />
+    <File Path="scripts/release.py" />
+    <File Path="scripts/serve.ps1" />
+  </Folder>
+  <Folder Name="/overrides/">
+    <File Path="overrides/main.html" />
   </Folder>
 </Solution>
