@@ -9,8 +9,8 @@ Use Visual Studio with the .NET desktop development workload and .NET 10 SDK. Cr
 Install from NuGet.org. In Visual Studio, select nuget.org and enable **Include prerelease**.
 
 ```powershell
-dotnet add package Substrate.PresentationFramework --version 0.1.0-preview.2
-dotnet add package Substrate.DependencyInjection --version 0.1.0-preview.2
+dotnet add package Substrate.PresentationFramework --version {{ current }}
+dotnet add package Substrate.DependencyInjection --version {{ current }}
 ```
 
 The second package is used by this tutorial and is optional for applications not using DI. Both reference `Substrate.Core` transitively.

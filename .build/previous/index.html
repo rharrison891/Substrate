@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build more. Configure less. · Substrate Solutions</title>
+<meta name="description" content="Developer tools for .NET 10 WPF. Generate ViewModels with Kitten and build native interfaces with Substrate.">
+<link rel="canonical" href="https://substratesolutions.co.uk/">
+<link rel="icon" href="/images/SubstrateNew.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script defer src="/assets/site.js"></script>
+</head>
+<body class="">
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="/"><img src="/images/SubstrateNew.png" width="44" height="45" alt="">Substrate Solutions</a>
+<nav aria-label="Main">
+
+<a href="/kitten/" >Kitten</a>
+
+<a href="/substrate/" >Substrate</a>
+
+<a href="/licensing/" >Licensing</a>
+
+<a href="/contact/" >Contact</a>
+
+<a href="/documentation/" >Documentation <span aria-hidden="true">↗</span></a>
+
+</nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap split">
+<div><div class="kicker">Developer tools for WPF</div>
+<h1>Build more.<br><em>Configure less.</em></h1>
+<p>Turn XAML into working ViewModels and build modern WPF interfaces. Keep your architecture and application logic in your hands.</p>
+<div class="actions"><a class="button" href="/kitten/">Explore Kitten <span>→</span></a><a class="button secondary" href="/substrate/">Discover Substrate <span>→</span></a></div></div>
+<img class="stack" src="/assets/stack.svg" alt="" width="560" height="490">
+</div></section>
+<section><div class="wrap">
+<div class="kicker">Kitten.V · 0.1.0-preview.1 · Coming soon</div>
+<h2>Meet Kitten</h2>
+<p>Install one package. Write XAML. Get your ViewModel.</p>
+<div class="pair compare">
+<figure><figcaption>MainWindow.xaml<button hidden type="button" aria-live="polite">Copy</button></figcaption><pre tabindex="0"><code><span class="nt">&lt;TextBox</span>
+<span class="w">    </span><span class="na">Text=</span><span class="s">"{Binding FirstName,</span>
+<span class="s">        UpdateSourceTrigger=PropertyChanged}"</span><span class="w"> </span><span class="nt">/&gt;</span></code></pre></figure>
+<figure><figcaption>Generated behaviour · simplified<button hidden type="button" aria-live="polite">Copy</button></figcaption><pre tabindex="0"><code><span class="k">public</span><span class="w"> </span><span class="kt">string?</span><span class="w"> </span><span class="n">FirstName</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">get</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">Get</span><span class="o">&lt;</span><span class="kt">string?</span><span class="o">&gt;</span><span class="p">();</span>
+<span class="w">    </span><span class="k">set</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">Set</span><span class="p">(</span><span class="k">value</span><span class="p">);</span>
+<span class="p">}</span></code></pre></figure>
+</div>
+<p>Save your XAML and Kitten refreshes C# completion. It infers a string from TextBox.Text and supplies an observable property on the ViewModel.</p>
+<div class="grid">
+<article><h3>Start with native WPF</h3>One Kitten.V reference brings in Substrate.Core automatically. Your existing Window and controls can stay.</article>
+<article><h3>Connect commands</h3>Bind a button and write its handler. Kitten generates the command and follows your parameter type.</article>
+<article><h3>Take ownership</h3>Write your own getter when you need one. Kitten tracks its direct inputs for computed change notifications.</article>
+</div>
+<a href="/documentation/kitten/">Follow the Kitten quick start →</a>
+</div></section>
+<section class="cyan" id="native-wpf-less-infrastructure"><div class="wrap"><div class="kicker">Framework · MIT</div><h2 id="solid-foundations-for-wpf-development">Discover Substrate</h2>
+<p>Build on native WPF with four modular packages. Choose the pieces that fit your application.</p>
+<div class="grid">
+<article><h3>State and behaviour</h3>Use observable and computed properties alongside synchronous and asynchronous commands.</article>
+<article><h3>Controls and themes</h3>Combine modern controls, event-to-command bindings and custom window chrome with built-in WPF elements.</article>
+<article><h3>Services and inspection</h3>Connect Microsoft dependency injection and inspect your running application with the developer console.</article>
+</div><a href="/substrate/">Explore the packages →</a></div></section>
+<section><div class="wrap"><h2>Better together. Powerful independently.</h2>
+<p>Use Kitten with native WPF, adopt Substrate on its own, or bring Substrate’s themed controls into a Kitten project. PresentationFramework is optional.</p>
+<h3>Licensing</h3><p>Substrate is MIT-licensed. The proprietary Kitten Free Preview licence permits personal and commercial development at no charge, with no Kitten royalties on your applications. <a href="/licensing/">Read the terms →</a></p>
+<h3 id="install-in-your-wpf-project">Get started</h3><div class="actions"><a class="button" href="/documentation/kitten/">Kitten quick start →</a><a class="button secondary" href="/documentation/getting-started/">Install Substrate →</a><a href="/documentation/">All documentation →</a></div></div></section>
+</main>
+<footer><div class="wrap bar"><small>© 2026 <a href="https://substratesolutions.co.uk/">Substrate Solutions</a></small><nav aria-label="Footer"><a href="/documentation/releases/">Release notes</a><a href="/licensing/">Licensing</a><a href="/contact/">Contact</a><a href="mailto:substratewpf@gmail.com">substratewpf@gmail.com</a><a href="https://x.com/SubstrateWPF">X @SubstrateWPF</a><a href="https://github.com/rharrison891/Substrate.PresentationFramework">GitHub ↗</a></nav></div></footer>
+</body></html>

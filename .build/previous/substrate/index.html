@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Substrate for WPF · Substrate Solutions</title>
+<meta name="description" content="Explore four MIT-licensed packages for .NET 10, including themed controls, observable state and developer tools.">
+<link rel="canonical" href="https://substratesolutions.co.uk/substrate/">
+<link rel="icon" href="/images/SubstrateNew.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script defer src="/assets/site.js"></script>
+</head>
+<body class="substrate">
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="/"><img src="/images/SubstrateNew.png" width="44" height="45" alt="">Substrate Solutions</a>
+<nav aria-label="Main">
+
+<a href="/kitten/" >Kitten</a>
+
+<a href="/substrate/" aria-current="page">Substrate</a>
+
+<a href="/licensing/" >Licensing</a>
+
+<a href="/contact/" >Contact</a>
+
+<a href="/documentation/" >Documentation <span aria-hidden="true">↗</span></a>
+
+</nav></div></header>
+<main id="main">
+<section class="intro"><div class="wrap"><div class="kicker">MIT · 0.1.0-preview.3 · Coming soon</div>
+<h1>Substrate</h1><p>Solid foundations for WPF development. Start with observable state or bring a complete themed interface to your .NET 10 application.</p>
+<div class="actions"><a class="button" href="/documentation/getting-started/">Install 0.1.0-preview.2 →</a><a href="https://github.com/rharrison891/Substrate.PresentationFramework">View on GitHub ↗</a></div></div></section>
+<section><div class="wrap"><h2>Choose your packages</h2>
+<div class="pair">
+<article><h3><a href="/documentation/notify/">Substrate.Core</a></h3>Share observable state, commands and navigation between views. Core also provides the runtime foundation for Kitten.</article>
+<article><h3><a href="/documentation/controls/">Substrate.PresentationFramework</a></h3>Mix themed subclasses of native WPF controls with standard elements. Add window chrome, icons and overlays as needed.</article>
+<article><h3><a href="/documentation/dependency-injection/">Substrate.DependencyInjection</a></h3>Call <code>services.AddSubstrate()</code> on a Microsoft service collection to integrate navigation with dependency injection.</article>
+<article><h3><a href="/documentation/developer-tools/">Substrate.DeveloperTools</a></h3>Host an extensible console in your application for development and inspection. Keep diagnostic features out of production builds.</article>
+</div></div></section>
+<section><div class="wrap read"><div class="kicker">Core · 0.1.0-preview.3 · Coming soon</div><h2>Keep related state in sync</h2>
+<p>Get and Set handle per-instance storage and change notifications. Register a dependency once so the UI also refreshes Caption whenever Name changes.</p>
+<figure><figcaption>Customer.cs<button hidden type="button" aria-live="polite">Copy</button></figcaption><pre tabindex="0"><code><span class="k">using</span><span class="w"> </span><span class="nn">Substrate.Core</span><span class="p">;</span>
+
+<span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">Customer</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">SubstrateObject</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">string?</span><span class="w"> </span><span class="n">Name</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="k">get</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">Get</span><span class="o">&lt;</span><span class="kt">string?</span><span class="o">&gt;</span><span class="p">();</span>
+<span class="w">        </span><span class="k">set</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">Set</span><span class="p">(</span><span class="k">value</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">static</span><span class="w"> </span><span class="k">readonly</span><span class="w"> </span><span class="n">ComputedProperty</span><span class="w"> </span><span class="n">CaptionProperty</span><span class="w"> </span><span class="o">=</span>
+<span class="w">        </span><span class="n">ObservableProperty</span><span class="p">.</span><span class="n">RegisterComputed</span><span class="o">&lt;</span><span class="n">Customer</span><span class="o">&gt;</span><span class="p">([</span><span class="k">nameof</span><span class="p">(</span><span class="n">Name</span><span class="p">)]);</span>
+
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">Caption</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="s">$"Customer: {Name}"</span><span class="p">;</span>
+<span class="p">}</span></code></pre></figure>
+<h3>Connect native events to commands</h3>
+<p>Substrate ships generated WPF control subclasses. Bind a generated TextChangedCommand to a command on the DataContext. Use Button.Command for ordinary button actions.</p>
+<figure><figcaption>Inside a ViewModel · using Substrate.Core<button hidden type="button" aria-live="polite">Copy</button></figcaption><pre tabindex="0"><code><span class="k">public</span><span class="w"> </span><span class="n">SubstrateCommand</span><span class="w"> </span><span class="n">ChangedCommand</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="o">=</span>
+<span class="w">    </span><span class="k">new</span><span class="w"> </span><span class="nf">SubstrateCommand</span><span class="p">(</span><span class="n">args</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">System</span><span class="p">.</span><span class="n">Diagnostics</span><span class="p">.</span><span class="n">Debug</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="n">args</span><span class="p">));</span></code></pre></figure>
+<figure><figcaption>Window markup · standard WPF default namespace<button hidden type="button" aria-live="polite">Copy</button></figcaption><pre tabindex="0"><code><span class="nt">&lt;s:SubstrateWindow</span><span class="w"> </span><span class="na">xmlns:s=</span><span class="s">"https://substrate.dev/wpf"</span>
+<span class="w">                   </span><span class="na">ShowThemeSwitch=</span><span class="s">"True"</span><span class="nt">&gt;</span>
+<span class="w">    </span><span class="nt">&lt;s:SubstrateTextBox</span><span class="w"> </span><span class="na">TextChangedCommand=</span><span class="s">"{Binding ChangedCommand}"</span><span class="w"> </span><span class="nt">/&gt;</span>
+<span class="nt">&lt;/s:SubstrateWindow&gt;</span></code></pre></figure>
+<p>Derive the code-behind from SubstrateWindow to use its custom title bar. Initialise <code>ThemeManager.Initialize(Theme.Dark)</code> from Substrate.PresentationFramework.Themes before displaying the window. The title bar switch lets users change themes.</p>
+<p>For long-running work, AsyncSubstrateCommand accepts a cancellation token. <a href="/documentation/commands/">See an asynchronous search example →</a></p>
+<a href="/documentation/features/">Read the framework guide →</a></div></section>
+</main>
+<footer><div class="wrap bar"><small>© 2026 <a href="https://substratesolutions.co.uk/">Substrate Solutions</a></small><nav aria-label="Footer"><a href="/documentation/releases/">Release notes</a><a href="/licensing/">Licensing</a><a href="/contact/">Contact</a><a href="mailto:substratewpf@gmail.com">substratewpf@gmail.com</a><a href="https://x.com/SubstrateWPF">X @SubstrateWPF</a><a href="https://github.com/rharrison891/Substrate.PresentationFramework">GitHub ↗</a></nav></div></footer>
+</body></html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kitten.V for WPF · Substrate Solutions</title>
+<meta name="description" content="Generate observable properties, ViewModels and commands from XAML with a Roslyn incremental generator.">
+<link rel="canonical" href="https://substratesolutions.co.uk/kitten/">
+<link rel="icon" href="/images/SubstrateNew.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script defer src="/assets/site.js"></script>
+</head>
+<body class="kitten">
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="/"><img src="/images/SubstrateNew.png" width="44" height="45" alt="">Substrate Solutions</a>
+<nav aria-label="Main">
+
+<a href="/kitten/" aria-current="page">Kitten</a>
+
+<a href="/substrate/" >Substrate</a>
+
+<a href="/licensing/" >Licensing</a>
+
+<a href="/contact/" >Contact</a>
+
+<a href="/documentation/" >Documentation <span aria-hidden="true">↗</span></a>
+
+</nav></div></header>
+<main id="main">
+<section class="intro"><div class="wrap"><div class="kicker">Kitten.V · 0.1.0-preview.1 · Coming soon</div>
+<h1>Kitten <em>for WPF</em></h1>
+<p>Start with XAML. Grow into MVVM. Stay in control.</p>
+<p>Describe your interface in XAML and write behaviour in C#. Kitten’s Roslyn incremental source generator supplies the ViewModel, properties and commands that connect them.</p>
+<div class="actions"><a class="button" href="/documentation/kitten/">Build your first app →</a><a href="/documentation/limitations/">Preview limitations →</a></div></div></section>
+<section><div class="wrap read">
+<h2>One package. An ordinary Window.</h2>
+<p>Start with a standard C# WPF project on Windows targeting .NET 10. Kitten.V pulls in Substrate.Core 0.1.0-preview.3 automatically. Keep your native controls.</p>
+<figure><figcaption>PowerShell · after publication<button hidden type="button" aria-live="polite">Copy</button></figcaption><pre tabindex="0"><code><span class="n">dotnet</span> <span class="n">add</span> <span class="n">package</span> <span class="n">Kitten</span><span class="p">.</span><span class="n">V</span> <span class="p">-</span><span class="n">-version</span> <span class="s2">"[0.1.0-preview.1]"</span></code></pre></figure>
+<p>Bind the Window to its own ViewModel property. Kitten supplies that property and a nested ViewModelType.</p>
+<figure><figcaption>MainWindow.xaml · Window attribute<button hidden type="button" aria-live="polite">Copy</button></figcaption><pre tabindex="0"><code>DataContext="{Binding<span class="w"> </span>ViewModel,
+<span class="w">                      </span>RelativeSource={RelativeSource<span class="w"> </span>Self}}"</code></pre></figure>
+<h3>Save XAML to generate properties</h3>
+<figure><figcaption>Inside a StackPanel<button hidden type="button" aria-live="polite">Copy</button></figcaption><pre tabindex="0"><code><span class="nt">&lt;TextBox</span><span class="w"> </span><span class="na">Text=</span><span class="s">"{Binding FirstName,</span>
+<span class="s">                        UpdateSourceTrigger=PropertyChanged}"</span><span class="w"> </span><span class="nt">/&gt;</span>
+<span class="nt">&lt;TextBox</span><span class="w"> </span><span class="na">Text=</span><span class="s">"{Binding LastName,</span>
+<span class="s">                        UpdateSourceTrigger=PropertyChanged}"</span><span class="w"> </span><span class="nt">/&gt;</span>
+<span class="nt">&lt;TextBlock</span><span class="w"> </span><span class="na">Text=</span><span class="s">"{Binding FullName, Mode=OneWay}"</span><span class="w"> </span><span class="nt">/&gt;</span></code></pre></figure>
+<p>TextBox.Text tells Kitten to infer strings. Save the XAML Page to refresh completion for the observable properties. The one-way binding displays FullName, but only you know how the names should be combined.</p>
+</div></section>
+<section><div class="wrap read"><h2>Take over one property</h2>
+<p>Add this partial class inside MainWindow. Your getter replaces the generated FullName property.</p>
+<figure><figcaption>MainWindow.xaml.cs<button hidden type="button" aria-live="polite">Copy</button></figcaption><pre tabindex="0"><code><span class="k">public</span><span class="w"> </span><span class="k">partial</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">ViewModelType</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">Substrate</span><span class="p">.</span><span class="n">Core</span><span class="p">.</span><span class="n">SubstrateObject</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">FullName</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="s">$"{FirstName} {LastName}"</span><span class="p">;</span>
+<span class="p">}</span></code></pre></figure>
+<p>Kitten withdraws its property and registers FullNameProperty with FirstName and LastName as sources. Changing either raises a notification for FullName. Your getter computes the value when WPF reads it.</p>
+<h3>Give a button something to do</h3>
+<figure><figcaption>MainWindow.xaml<button hidden type="button" aria-live="polite">Copy</button></figcaption><pre tabindex="0"><code><span class="nt">&lt;Button</span><span class="w"> </span><span class="na">Content=</span><span class="s">"Save"</span>
+<span class="w">        </span><span class="na">Command=</span><span class="s">"{Binding SaveCommand}"</span>
+<span class="w">        </span><span class="na">CommandParameter=</span><span class="s">"{Binding FullName}"</span><span class="w"> </span><span class="nt">/&gt;</span></code></pre></figure>
+<figure><figcaption>Inside ViewModelType<button hidden type="button" aria-live="polite">Copy</button></figcaption><pre tabindex="0"><code><span class="k">private</span><span class="w"> </span><span class="k">async</span><span class="w"> </span><span class="n">Task</span><span class="w"> </span><span class="nf">OnSave</span><span class="p">(</span><span class="kt">string?</span><span class="w"> </span><span class="n">fullname</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">await</span><span class="w"> </span><span class="n">Task</span><span class="p">.</span><span class="n">Delay</span><span class="p">(</span><span class="mi">1000</span><span class="p">);</span>
+<span class="w">    </span><span class="n">MessageBox</span><span class="p">.</span><span class="n">Show</span><span class="p">(</span><span class="s">$"Hello {fullname}"</span><span class="p">);</span>
+<span class="p">}</span></code></pre></figure>
+<p>Kitten generates a typed asynchronous SaveCommand. WPF passes the current full name to your handler. This example shows a greeting after a delay. Replace the body with your save operation.</p>
+</div></section>
+<section><div class="wrap"><h2>Grow beyond a single form</h2><div class="grid">
+<article><h3>Lists and templates</h3>Bind ItemsSource to Customers. Kitten uses the collection’s item type for selection and the DataTemplate’s binding context.</article>
+<article><h3>Your own models</h3>Declare your own ViewModel property and partial model. Initialise nested objects before binding to paths such as Address.City.</article>
+<article><h3>Custom controls</h3>A TemplateBinding to Title inside a typed ControlTemplate can supply evidence for a dependency property on your partial control.</article>
+</div><p>Add <a href="/substrate/">Substrate.PresentationFramework</a> for themes and event commands. Static inference has limits around converters, runtime resources and dynamic contexts.</p>
+<a href="/documentation/examples/">Explore more examples →</a></div></section>
+</main>
+<footer><div class="wrap bar"><small>© 2026 <a href="https://substratesolutions.co.uk/">Substrate Solutions</a></small><nav aria-label="Footer"><a href="/documentation/releases/">Release notes</a><a href="/licensing/">Licensing</a><a href="/contact/">Contact</a><a href="mailto:substratewpf@gmail.com">substratewpf@gmail.com</a><a href="https://x.com/SubstrateWPF">X @SubstrateWPF</a><a href="https://github.com/rharrison891/Substrate.PresentationFramework">GitHub ↗</a></nav></div></footer>
+</body></html>

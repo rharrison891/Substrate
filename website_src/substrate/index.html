@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="intro"><div class="wrap"><div class="kicker">MIT · {{ substrate }} · {{ status }}</div>
+<h1>Substrate</h1><p>Solid foundations for WPF development. Start with observable state or bring a complete themed interface to your .NET 10 application.</p>
+<div class="actions"><a class="button" href="/documentation/getting-started/">Install {{ current }} →</a><a href="{{ github }}">View on GitHub ↗</a></div></div></section>
+<section><div class="wrap"><h2>Choose your packages</h2>
+<div class="pair">
+<article><h3><a href="/documentation/notify/">Substrate.Core</a></h3>Share observable state, commands and navigation between views. Core also provides the runtime foundation for Kitten.</article>
+<article><h3><a href="/documentation/controls/">Substrate.PresentationFramework</a></h3>Mix themed subclasses of native WPF controls with standard elements. Add window chrome, icons and overlays as needed.</article>
+<article><h3><a href="/documentation/dependency-injection/">Substrate.DependencyInjection</a></h3>Call <code>services.AddSubstrate()</code> on a Microsoft service collection to integrate navigation with dependency injection.</article>
+<article><h3><a href="/documentation/developer-tools/">Substrate.DeveloperTools</a></h3>Host an extensible console in your application for development and inspection. Keep diagnostic features out of production builds.</article>
+</div></div></section>
+<section><div class="wrap read"><div class="kicker">Core · {{ substrate }} · {{ status }}</div><h2>Keep related state in sync</h2>
+<p>Get and Set handle per-instance storage and change notifications. Register a dependency once so the UI also refreshes Caption whenever Name changes.</p>
+{{ code('Customer.cs','csharp','using Substrate.Core;\n\npublic class Customer : SubstrateObject\n{\n    public string? Name\n    {\n        get => Get<string?>();\n        set => Set(value);\n    }\n\n    public static readonly ComputedProperty CaptionProperty =\n        ObservableProperty.RegisterComputed<Customer>([nameof(Name)]);\n\n    public string Caption => $"Customer: {Name}";\n}') }}
+<h3>Connect native events to commands</h3>
+<p>Substrate ships generated WPF control subclasses. Bind a generated TextChangedCommand to a command on the DataContext. Use Button.Command for ordinary button actions.</p>
+{{ code('Inside a ViewModel · using Substrate.Core','csharp','public SubstrateCommand ChangedCommand { get; } =\n    new SubstrateCommand(args => System.Diagnostics.Debug.WriteLine(args));') }}
+{{ code('Window markup · standard WPF default namespace','xml','<s:SubstrateWindow xmlns:s="https://substrate.dev/wpf"\n                   ShowThemeSwitch="True">\n    <s:SubstrateTextBox TextChangedCommand="{Binding ChangedCommand}" />\n</s:SubstrateWindow>') }}
+<p>Derive the code-behind from SubstrateWindow to use its custom title bar. Initialise <code>ThemeManager.Initialize(Theme.Dark)</code> from Substrate.PresentationFramework.Themes before displaying the window. The title bar switch lets users change themes.</p>
+<p>For long-running work, AsyncSubstrateCommand accepts a cancellation token. <a href="/documentation/commands/">See an asynchronous search example →</a></p>
+<a href="/documentation/features/">Read the framework guide →</a></div></section>
+{% endblock %}

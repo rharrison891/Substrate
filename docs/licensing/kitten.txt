@@ -1,0 +1,161 @@
+KITTEN FREE PREVIEW LICENCE
+
+Licence Version: 1.0
+Applicable Release: Kitten.V 0.1.0-preview.1
+
+Copyright © 2026 Richard Harrison, trading as Substrate Solutions where applicable.
+All rights reserved.
+
+1. DEFINITIONS
+
+"Licensor" means the copyright holder identified above.
+
+"Software" means Kitten.V and the proprietary supporting components distributed with it under this licence, including associated binaries, build infrastructure and documentation.
+
+"Licensee" means the individual or organisation exercising rights under this licence.
+
+"Generated Code" means source code produced by the Software as part of the Licensee's software development process.
+
+2. GRANT OF LICENCE
+
+Subject to compliance with this licence, the Licensor grants the Licensee a worldwide, non-exclusive, royalty-free, perpetual licence to install, execute and use the licensed version of the Software.
+
+The Software may be used without charge for:
+
+- Personal development.
+- Educational purposes.
+- Open-source development.
+- Commercial development.
+- Internal business applications.
+- Evaluation and research.
+- Development of applications intended for commercial distribution.
+
+There are no restrictions based on the Licensee's organisation size, revenue, number of developers or number of applications developed.
+
+The Licensee may install and use the Software on multiple development machines, build servers and continuous integration environments.
+
+3. GENERATED CODE AND APPLICATION DISTRIBUTION
+
+The Licensor claims no ownership of the Licensee's original application code.
+
+To the extent that the Licensor holds intellectual property rights in Generated Code, the Licensor grants the Licensee a worldwide, perpetual, royalty-free licence to use, reproduce, modify, distribute, sublicense and commercially exploit that Generated Code, including as part of open-source or proprietary applications.
+
+Applications developed using the Software may be distributed, licensed and sold without payment of royalties or additional licence fees to the Licensor.
+
+The Licensee is not required to display Kitten branding or attribution within applications developed using the Software.
+
+Third-party components and dependencies remain subject to their respective licences.
+
+4. PERMITTED COPYING
+
+The Licensee may reproduce copies of the Software as reasonably necessary for:
+
+- Installation and authorised development.
+- Internal package caching and restoration.
+- Automated build and continuous integration processes.
+- Internal organisational distribution for authorised use.
+- Backup and disaster recovery.
+
+Such copies must retain applicable copyright and licensing notices.
+
+5. RESTRICTIONS
+
+Except as expressly permitted by this licence or applicable law, the Licensee must not:
+
+a. Sell, sublicense or publicly redistribute the Software itself without prior written permission from the Licensor.
+
+b. Repackage, rebrand or distribute the Software as an independent development product or service.
+
+c. Modify the Software's binaries or proprietary implementation without prior written permission.
+
+d. Reverse engineer, decompile or disassemble the Software, except where such activities are permitted by applicable law.
+
+e. Remove or alter applicable copyright, ownership or licensing notices contained within the Software.
+
+f. Misrepresent the ownership, authorship or origin of the Software.
+
+These restrictions do not apply to Generated Code or to independently licensed third-party components to the extent that their respective licences permit such activities.
+
+Nothing in this licence restricts rights that cannot lawfully be excluded, including applicable statutory software interoperability, observation, study and testing rights.
+
+6. INTELLECTUAL PROPERTY
+
+The Software is proprietary and is licensed, not sold.
+
+All intellectual property rights in the proprietary Software remain with the Licensor or their respective rights holders.
+
+Except for the rights expressly granted under this licence, no additional intellectual property rights are transferred to the Licensee.
+
+This licence does not grant permission to use the Licensor's trademarks, logos or branding in a manner that implies endorsement, affiliation or sponsorship.
+
+7. PREVIEW STATUS
+
+The Software is designated as a preview release.
+
+It may contain defects, incomplete functionality, compatibility limitations or behaviour that changes in future releases.
+
+The Licensee should independently evaluate the suitability of the Software and Generated Code for their intended purposes.
+
+The Licensor makes no commitment to provide ongoing maintenance, technical support, updates, security fixes or compatibility with future development environments.
+
+8. FUTURE RELEASES
+
+This licence applies to the version of the Software distributed with it.
+
+Future versions, additional products, services and professional or enterprise editions may be offered under different licensing or commercial terms.
+
+Changes to the licensing terms of future versions do not retrospectively revoke the rights granted under this licence for the licensed version.
+
+The Licensee may continue using the licensed version without payment, subject to continued compliance with this licence.
+
+9. THIRD-PARTY COMPONENTS
+
+The Software may incorporate or depend upon separately licensed components.
+
+Those components remain subject to their respective licensing terms.
+
+Applicable third-party copyright statements, licence texts and attribution notices are provided where required.
+
+Nothing in this licence limits rights granted under an applicable third-party licence.
+
+10. WARRANTY
+
+To the maximum extent permitted by applicable law, the Software is provided on an "AS IS" and "AS AVAILABLE" basis, without express or implied warranties, including warranties of satisfactory quality, fitness for a particular purpose or uninterrupted operation.
+
+Nothing in this licence excludes or restricts any warranty, statutory right or remedy that cannot lawfully be excluded or restricted.
+
+11. LIMITATION OF LIABILITY
+
+To the extent permitted by applicable law, the Licensor shall not be liable for indirect or consequential losses arising from the use of, or inability to use, the Software.
+
+Nothing in this licence excludes or limits liability for:
+
+- Death or personal injury caused by negligence.
+- Fraud or fraudulent misrepresentation.
+- Any liability that cannot lawfully be excluded or restricted.
+
+Consumers retain all applicable statutory rights and remedies.
+
+12. TERMINATION
+
+The Licensor may terminate the Licensee's right to use the Software following a material breach of this licence that remains uncorrected for thirty days after written notice.
+
+Following termination, the Licensee must cease using the Software and remove copies of the proprietary Software under their control, except where retention is required by law.
+
+Termination does not revoke rights previously granted in Generated Code or applications lawfully developed under this licence.
+
+13. SEVERABILITY
+
+If any provision of this licence is determined to be invalid or unenforceable, the remaining provisions shall continue to apply to the extent permitted by law.
+
+14. GOVERNING LAW
+
+This licence is governed by the laws of England and Wales, subject to any mandatory legal protections applicable in the Licensee's jurisdiction.
+
+Nothing in this section deprives consumers of mandatory legal protections or jurisdictional rights available to them.
+
+15. CONTACT
+
+Licensing enquiries and requests for additional permissions may be directed to Substrate Solutions through:
+
+https://substratesolutions.co.uk/KITTEN
