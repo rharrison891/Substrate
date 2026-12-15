@@ -1,26 +1,30 @@
 <Solution>
-  <Project Path="docs/" Type="Website" DisplayName="docs">
-    <BuildType Project="Debug" />
-    <Properties Name="WebsiteProperties">
-      <Property Name="Debug.AspNetCompiler.Debug" Value="&quot;True&quot;" />
-      <Property Name="Debug.AspNetCompiler.FixedNames" Value="&quot;false&quot;" />
-      <Property Name="Debug.AspNetCompiler.ForceOverwrite" Value="&quot;true&quot;" />
-      <Property Name="Debug.AspNetCompiler.PhysicalPath" Value="&quot;docs\&quot;" />
-      <Property Name="Debug.AspNetCompiler.TargetPath" Value="&quot;PrecompiledWeb\localhost_55462\&quot;" />
-      <Property Name="Debug.AspNetCompiler.Updateable" Value="&quot;true&quot;" />
-      <Property Name="Debug.AspNetCompiler.VirtualPath" Value="&quot;/localhost_55462&quot;" />
-      <Property Name="Release.AspNetCompiler.Debug" Value="&quot;False&quot;" />
-      <Property Name="Release.AspNetCompiler.FixedNames" Value="&quot;false&quot;" />
-      <Property Name="Release.AspNetCompiler.ForceOverwrite" Value="&quot;true&quot;" />
-      <Property Name="Release.AspNetCompiler.PhysicalPath" Value="&quot;docs\&quot;" />
-      <Property Name="Release.AspNetCompiler.TargetPath" Value="&quot;PrecompiledWeb\localhost_55462\&quot;" />
-      <Property Name="Release.AspNetCompiler.Updateable" Value="&quot;true&quot;" />
-      <Property Name="Release.AspNetCompiler.VirtualPath" Value="&quot;/localhost_55462&quot;" />
-      <Property Name="TargetFrameworkMoniker" Value="&quot;.NETFramework,Version%3Dv4.0&quot;" />
-      <Property Name="VWDPort" Value="&quot;55462&quot;" />
-    </Properties>
-  </Project>
-  <Project Path="src/Substrate.Generation.Attributes/Substrate.Generation.Attributes.csproj" />
-  <Project Path="src/Substrate.Generation.Test/Substrate.Generation.Test.csproj" />
-  <Project Path="src/Substrate.Generation/Substrate.Generation.Core.csproj" />
+  <Folder Name="/Site/">
+    <File Path="README.md" />
+    <File Path="LICENSE.txt" />
+    <File Path="mkdocs.yml" />
+    <File Path="requirements.txt" />
+  </Folder>
+  <Folder Name="/docs_src/">
+    <File Path="docs_src/animations.md" />
+    <File Path="docs_src/CNAME" />
+    <File Path="docs_src/commands.md" />
+    <File Path="docs_src/controls.md" />
+    <File Path="docs_src/dependency-injection.md" />
+    <File Path="docs_src/dependency-property.md" />
+    <File Path="docs_src/developer-tools.md" />
+    <File Path="docs_src/features.md" />
+    <File Path="docs_src/fonts.md" />
+    <File Path="docs_src/getting-started.md" />
+    <File Path="docs_src/icons.md" />
+    <File Path="docs_src/index.md" />
+    <File Path="docs_src/navigation.md" />
+    <File Path="docs_src/notify.md" />
+    <File Path="docs_src/roadmap.md" />
+    <File Path="docs_src/theme.md" />
+  </Folder>
+  <Folder Name="/docs_src/images/">
+    <File Path="docs_src/images/Substrate200.png" />
+    <File Path="docs_src/images/SubstrateNew.png" />
+  </Folder>
 </Solution>
