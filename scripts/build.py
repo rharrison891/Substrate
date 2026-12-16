@@ -18,7 +18,7 @@ from pygments import highlight
 from pygments.formatters import HtmlFormatter
 from pygments.lexers import get_lexer_by_name
 
-from release import values
+from release import feedback, values
 
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / ".build"
@@ -72,11 +72,11 @@ def assemble(site):
     for page, (title, description) in PAGES.items():
         name = (Path(page) / "index.html").as_posix()
         html = env.get_template(name).render(
-            **values(), code=code, product=page, title=title, description=description,
+            **values(), feedback=feedback(page), code=code, product=page, title=title, description=description,
             route="/" + name.removesuffix("index.html"),
             github="https://github.com/rharrison891/Substrate.PresentationFramework")
         write(site / name, html)
-    for asset in ("site.css", "site.js", "stack.svg"):
+    for asset in ("site.css", "site.js", "stack.svg", "feedback.css", "feedback.js"):
         write(site / "assets" / asset, (SOURCE / "assets" / asset).read_text(encoding="utf8"))
     for licence in ("kitten.txt", "substrate.txt"):
         shutil.copyfile(SOURCE / "licensing" / licence, site / "licensing" / licence)

@@ -36,6 +36,8 @@
     <File Path="docs_src/images/SubstrateNew.png" />
   </Folder>
   <Folder Name="/website_src/assets/">
+    <File Path="website_src/assets/feedback.css" />
+    <File Path="website_src/assets/feedback.js" />
     <File Path="website_src/assets/site.css" />
     <File Path="website_src/assets/site.js" />
     <File Path="website_src/assets/stack.svg" />
