@@ -1,13 +1,13 @@
 # Framework overview
 
-Substrate {{ current }} is distributed in four NuGet packages. Install only the parts your application needs.
+Substrate {{ current }} is distributed in four NuGet packages. Install only the parts your application needs. In Visual Studio, select nuget.org and enable **Include prerelease**.
 
 | Package | Responsibility |
 | --- | --- |
-| [Substrate.Core](https://www.nuget.org/packages/Substrate.Core) | Observable objects, commands, navigation and ViewModel lifecycle |
-| [Substrate.PresentationFramework](https://www.nuget.org/packages/Substrate.PresentationFramework) | Native WPF controls, property helpers, themes, icons, window chrome, overlays and animation |
-| [Substrate.DependencyInjection](https://www.nuget.org/packages/Substrate.DependencyInjection) | Optional Microsoft DI integration |
-| [Substrate.DeveloperTools](https://www.nuget.org/packages/Substrate.DeveloperTools) | Extensible in-application developer console |
+| [Substrate.Core](https://www.nuget.org/packages/Substrate.Core/{{ current }}) | Observable objects, commands, navigation and ViewModel lifecycle |
+| [Substrate.PresentationFramework](https://www.nuget.org/packages/Substrate.PresentationFramework/{{ current }}) | Native WPF controls, property helpers, themes, icons, window chrome, overlays and animation |
+| [Substrate.DependencyInjection](https://www.nuget.org/packages/Substrate.DependencyInjection/{{ current }}) | Optional Microsoft DI integration |
+| [Substrate.DeveloperTools](https://www.nuget.org/packages/Substrate.DeveloperTools/{{ current }}) | Extensible in-application developer console |
 
 Core and DI target .NET 10; WPF applications target `net10.0-windows` with `UseWPF` enabled. PresentationFramework and DeveloperTools are Windows-specific.
 

@@ -8,6 +8,7 @@
 <section><div class="wrap read">
 <h2>One package. An ordinary Window.</h2>
 <p>Start with a standard C# WPF project on Windows targeting .NET 10. Kitten.V pulls in Substrate.Core {{ substrate }} automatically. Keep your native controls.</p>
+<p>In Visual Studio, select nuget.org and enable <strong>Include prerelease</strong> to find <a href="https://www.nuget.org/packages/Kitten.V/{{ kitten }}">Kitten.V {{ kitten }}</a>. Or run this command in your project directory.</p>
 {{ code(install, 'powershell', 'dotnet add package Kitten.V --version "[' ~ kitten ~ ']"') }}
 <p>Bind the Window to its own ViewModel property. Kitten supplies that property and a nested ViewModelType.</p>
 {{ code('MainWindow.xaml · Window attribute','xml','DataContext="{Binding ViewModel,\n                      RelativeSource={RelativeSource Self}}"') }}

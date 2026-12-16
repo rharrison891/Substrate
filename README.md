@@ -28,6 +28,6 @@ If Windows locks the previous backup, the build reports a unique .build/previous
 
 ## Release switch
 
-Keep published false in versions.json until the exact Kitten.V and all four Substrate packages are public and verified on NuGet.org. This keeps the installation guide on Preview.2 and marks coordinated examples as upcoming. Change the boolean to true for the coordinated release, rebuild and check the homepage, installation commands, search and release notes. Update the two version strings for later releases only after checking the matching licences, APIs, archived guidance and dependencies. Keep the Preview.2 archive pinned.
+The five preview packages are public. Keep published true in versions.json. For each release, verify the exact package pages on NuGet.org, rebuild and check the homepage, installation commands, search and release notes. Update the two version strings for later releases only after checking the matching licences, APIs, archived guidance and dependencies. Keep the Preview.2 archive pinned.
 
 Review source and generated changes together. Publishing requires separate approval. See [the readiness report](LAUNCH-READINESS.md) for the review checklist and rollback procedure.

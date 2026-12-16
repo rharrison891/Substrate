@@ -9,7 +9,7 @@ def values():
     if type(live) is not bool:
         raise ValueError("published must be a boolean")
     return dict(data, current=data["substrate"] if live else "0.1.0-preview.2",
-                status="Published preview" if live else "Coming soon",
+                status="Available on NuGet.org" if live else "Coming soon",
                 install="PowerShell" if live else "PowerShell · after publication",
                 availability="Install the previews from NuGet.org." if live else
                 "These versions are not yet public. Use the installation commands after publication.")

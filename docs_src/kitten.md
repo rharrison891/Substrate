@@ -3,7 +3,7 @@
 Build a Contacts window that updates a full name as you type and greets you when you click Save.
 
 !!! info "Kitten.V {{ kitten }} · {{ status }}"
-    {{ availability }} Kitten.V restores Substrate.Core {{ substrate }} automatically. No PresentationFramework reference is required.
+    Kitten.V restores Substrate.Core {{ substrate }} automatically. No PresentationFramework reference is required.
 
 ## 1. Create a WPF application
 
@@ -18,7 +18,7 @@ Keep the template's `net10.0-windows` target and `UseWPF` enabled.
 
 ## 2. Install one package
 
-{{ availability }}
+In Visual Studio, open Manage NuGet Packages, select nuget.org and enable **Include prerelease**. Choose [Kitten.V {{ kitten }}](https://www.nuget.org/packages/Kitten.V/{{ kitten }}). Alternatively, run this command in the project directory.
 
 ```powershell
 dotnet add package Kitten.V --version "[{{ kitten }}]"

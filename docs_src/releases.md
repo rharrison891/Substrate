@@ -2,10 +2,10 @@
 
 ## Coordinated previews · {{ status }}
 
-{{ availability }}
+{{ availability }} In Visual Studio, select nuget.org and enable **Include prerelease**.
 
-- **Kitten.V {{ kitten }}** generates ViewModels, observable properties, commands, computed registrations and supported template dependency properties for .NET 10 WPF. [Quick start](kitten.md).
-- **Substrate {{ substrate }}** provides the matching Core computed property API. Keep optional PresentationFramework integration on the matching preview. [Computed example](examples.md).
+- **[Kitten.V {{ kitten }}](https://www.nuget.org/packages/Kitten.V/{{ kitten }})** generates ViewModels, observable properties, commands, computed registrations and supported template dependency properties for .NET 10 WPF. [Quick start](kitten.md).
+- **[Substrate {{ substrate }}](features.md)** provides the matching Core computed property API. Keep optional PresentationFramework integration on the matching preview. [Computed example](examples.md).
 
 Review [known limitations](limitations.md) before adopting preview APIs.
 

@@ -10,7 +10,7 @@ Substrate is an MIT-licensed, modular framework for Windows desktop applications
     All four packages are available on NuGet. This is a prerelease: APIs and visual styles may change before a stable release.
 
 [Get started](getting-started.md){ .md-button .md-button--primary }
-[View on NuGet](https://www.nuget.org/packages/Substrate.PresentationFramework){ .md-button }
+[View on NuGet](https://www.nuget.org/packages/Substrate.PresentationFramework/0.1.0-preview.2){ .md-button }
 
 ## Native WPF. Less infrastructure.
 
@@ -22,6 +22,8 @@ Substrate is an MIT-licensed, modular framework for Windows desktop applications
 Use ordinary WPF bindings, styles and data templates. No consumer source generator or manual import of framework control dictionaries is required.
 
 ## Install in your WPF project
+
+For this archived version, enable **Include prerelease** in Visual Studio and select 0.1.0-preview.2.
 
 ```powershell
 dotnet add package Substrate.PresentationFramework --version 0.1.0-preview.2

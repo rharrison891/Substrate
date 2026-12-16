@@ -4,13 +4,13 @@
 <div><div class="kicker">Developer tools for WPF</div>
 <h1>Build more.<br><em>Configure less.</em></h1>
 <p>Turn XAML into working ViewModels and build modern WPF interfaces. Keep your architecture and application logic in your hands.</p>
-<div class="actions"><a class="button" href="/kitten/">Explore Kitten <span>→</span></a><a class="button secondary" href="/substrate/">Discover Substrate <span>→</span></a></div></div>
+<div class="actions"><a class="button" href="/documentation/kitten/">Install Kitten <span>→</span></a><a class="button secondary" href="/substrate/">Discover Substrate <span>→</span></a></div></div>
 <img class="stack" src="/assets/stack.svg" alt="" width="560" height="490">
 </div></section>
 <section><div class="wrap">
 <div class="kicker">Kitten.V · {{ kitten }} · {{ status }}</div>
 <h2>Meet Kitten</h2>
-<p>Install one package. Write XAML. Get your ViewModel.</p>
+<p><a href="/kitten/">Explore Kitten</a> or install <a href="https://www.nuget.org/packages/Kitten.V/{{ kitten }}">Kitten.V</a> from NuGet.org. Write XAML. Get your ViewModel.</p>
 <div class="pair compare">
 {{ code('MainWindow.xaml', 'xml', '<TextBox\n    Text="{Binding FirstName,\n        UpdateSourceTrigger=PropertyChanged}" />') }}
 {{ code('Generated behaviour · simplified', 'csharp', 'public string? FirstName\n{\n    get => Get<string?>();\n    set => Set(value);\n}') }}
@@ -24,7 +24,7 @@
 <a href="/documentation/kitten/">Follow the Kitten quick start →</a>
 </div></section>
 <section class="cyan" id="native-wpf-less-infrastructure"><div class="wrap"><div class="kicker">Framework · MIT</div><h2 id="solid-foundations-for-wpf-development">Discover Substrate</h2>
-<p>Build on native WPF with four modular packages. Choose the pieces that fit your application.</p>
+<p>Substrate {{ substrate }} is available on NuGet.org in four modular packages. Choose the pieces that fit your application.</p>
 <div class="grid">
 <article><h3>State and behaviour</h3>Use observable and computed properties alongside synchronous and asynchronous commands.</article>
 <article><h3>Controls and themes</h3>Combine modern controls, event-to-command bindings and custom window chrome with built-in WPF elements.</article>

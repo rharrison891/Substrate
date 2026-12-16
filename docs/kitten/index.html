@@ -30,7 +30,7 @@
 
 </nav></div></header>
 <main id="main">
-<section class="intro"><div class="wrap"><div class="kicker">Kitten.V · 0.1.0-preview.1 · Coming soon</div>
+<section class="intro"><div class="wrap"><div class="kicker">Kitten.V · 0.1.0-preview.1 · Available on NuGet.org</div>
 <h1>Kitten <em>for WPF</em></h1>
 <p>Start with XAML. Grow into MVVM. Stay in control.</p>
 <p>Describe your interface in XAML and write behaviour in C#. Kitten’s Roslyn incremental source generator supplies the ViewModel, properties and commands that connect them.</p>
@@ -38,7 +38,8 @@
 <section><div class="wrap read">
 <h2>One package. An ordinary Window.</h2>
 <p>Start with a standard C# WPF project on Windows targeting .NET 10. Kitten.V pulls in Substrate.Core 0.1.0-preview.3 automatically. Keep your native controls.</p>
-<figure><figcaption>PowerShell · after publication<button hidden type="button" aria-live="polite">Copy</button></figcaption><pre tabindex="0"><code><span class="n">dotnet</span> <span class="n">add</span> <span class="n">package</span> <span class="n">Kitten</span><span class="p">.</span><span class="n">V</span> <span class="p">-</span><span class="n">-version</span> <span class="s2">"[0.1.0-preview.1]"</span></code></pre></figure>
+<p>In Visual Studio, select nuget.org and enable <strong>Include prerelease</strong> to find <a href="https://www.nuget.org/packages/Kitten.V/0.1.0-preview.1">Kitten.V 0.1.0-preview.1</a>. Or run this command in your project directory.</p>
+<figure><figcaption>PowerShell<button hidden type="button" aria-live="polite">Copy</button></figcaption><pre tabindex="0"><code><span class="n">dotnet</span> <span class="n">add</span> <span class="n">package</span> <span class="n">Kitten</span><span class="p">.</span><span class="n">V</span> <span class="p">-</span><span class="n">-version</span> <span class="s2">"[0.1.0-preview.1]"</span></code></pre></figure>
 <p>Bind the Window to its own ViewModel property. Kitten supplies that property and a nested ViewModelType.</p>
 <figure><figcaption>MainWindow.xaml · Window attribute<button hidden type="button" aria-live="polite">Copy</button></figcaption><pre tabindex="0"><code>DataContext="{Binding<span class="w"> </span>ViewModel,
 <span class="w">                      </span>RelativeSource={RelativeSource<span class="w"> </span>Self}}"</code></pre></figure>
@@ -75,6 +76,6 @@
 </div><p>Add <a href="/substrate/">Substrate.PresentationFramework</a> for themes and event commands. Static inference has limits around converters, runtime resources and dynamic contexts.</p>
 <a href="/documentation/examples/">Explore more examples →</a></div></section>
 </main>
-<div class="wrap substrate-feedback" data-product="Kitten.V" data-version=""></div>
+<div class="wrap substrate-feedback" data-product="Kitten.V" data-version="0.1.0-preview.1"></div>
 <footer><div class="wrap bar"><small>© 2026 <a href="https://substratesolutions.co.uk/">Substrate Solutions</a></small><nav aria-label="Footer"><a href="/documentation/releases/">Release notes</a><a href="/licensing/">Licensing</a><a href="/contact/">Contact</a><a href="mailto:substratewpf@gmail.com">substratewpf@gmail.com</a><a href="https://x.com/SubstrateWPF">X @SubstrateWPF</a><a href="https://github.com/rharrison891/Substrate.PresentationFramework">GitHub ↗</a></nav></div></footer>
 </body></html>
