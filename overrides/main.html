@@ -1,4 +1,11 @@
 {% extends "base.html" %}
+{% block extrahead %}{{ super() }}{% if page %}
+<link rel="stylesheet" href="/assets/feedback.css">
+<script defer src="/assets/feedback.js"></script>
+{% endif %}{% endblock %}
+{% block content %}{{ super() }}{% if page %}
+<div class="substrate-feedback" data-product="{{ page_feedback[0] }}" data-version="{{ page_feedback[1] }}"></div>
+{% endif %}{% endblock %}
 {% block header %}
 {{ super() }}
 <nav class="company" aria-label="Company">

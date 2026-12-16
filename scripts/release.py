@@ -15,6 +15,24 @@ def values():
                 "These versions are not yet public. Use the installation commands after publication.")
 
 
+def feedback(product):
+    release = values()
+    if product == "preview-2":
+        return ("Substrate", "0.1.0-preview.2")
+    if product in ("kitten", "substrate"):
+        name = "Kitten.V" if product == "kitten" else "Substrate"
+        return (name, release[product] if release["published"] else "")
+    return ("", "")
+
+
+def on_page_context(context, page, **kwargs):
+    slug = Path(page.file.src_uri).stem
+    if page.parent and page.parent.title == "Substrate":
+        slug = "substrate"
+    context["page_feedback"] = feedback(slug)
+    return context
+
+
 def on_page_markdown(markdown, **kwargs):
     for name, value in values().items():
         markdown = markdown.replace("{{ " + name + " }}", str(value))
