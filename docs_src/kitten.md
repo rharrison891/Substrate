@@ -5,6 +5,8 @@ Build a Contacts window that updates a full name as you type and greets you when
 !!! info "Kitten.V {{ kitten }} · {{ status }}"
     Kitten.V restores Substrate.Core {{ substrate }} automatically. No PresentationFramework reference is required.
 
+For Preview.2, see [custom templates and the generation pipeline](template-contexts.md).
+
 ## 1. Create a WPF application
 
 Use Windows, C# and a WPF-enabled .NET 10 SDK. The tested SDK is 10.0.401. Use a Roslyn host compatible with Microsoft.CodeAnalysis.CSharp 5.9.0.

@@ -29,4 +29,4 @@ For this archived version, enable **Include prerelease** in Visual Studio and se
 dotnet add package Substrate.PresentationFramework --version 0.1.0-preview.2
 ```
 
-Explore the [four packages](features.md) and the [roadmap](roadmap.md).
+Explore the [current packages](features.md) and the [roadmap](roadmap.md).

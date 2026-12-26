@@ -31,6 +31,7 @@ nav:
   - Documentation: index.md
   - Kitten:
       - Quick start: kitten.md
+      - Template contexts: template-contexts.md
   - Substrate:
       - Getting started: getting-started.md
       - Overview: features.md
@@ -48,6 +49,8 @@ nav:
   - Tutorials and examples: examples.md
   - Releases:
       - Release notes: releases.md
+      - Substrate Preview.4: substrate-preview-4.md
+      - Kitten.V Preview.2: kitten-preview-2.md
       - Substrate Preview.2: preview-2.md
       - Roadmap: roadmap.md
   - Troubleshooting: troubleshooting.md

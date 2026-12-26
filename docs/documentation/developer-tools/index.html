@@ -328,6 +328,34 @@
 
 
 
+
+
+
+
+
+
+    <li class="md-nav__item">
+      <a href="../template-contexts/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Template contexts
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
           </ul>
         </nav>
 
@@ -736,6 +764,24 @@
 
 
 
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Overlays and developer tools
+
+
+
+  </span>
+
+
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+
       <a href="./" class="md-nav__link md-nav__link--active">
 
 
@@ -752,6 +798,75 @@
 
 
       </a>
+
+
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+
+
+
+
+
+
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+
+        <li class="md-nav__item">
+  <a href="#substrate-preview4" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Substrate Preview.4
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="Substrate Preview.4">
+      <ul class="md-nav__list">
+
+          <li class="md-nav__item">
+  <a href="#position-a-panel" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Position a panel
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#notify-and-ask-from-a-viewmodel" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Notify and ask from a ViewModel
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#inspect-logs-and-bindings" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Inspect logs and bindings
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+    </ul>
+
+</nav>
 
     </li>
 
@@ -854,6 +969,62 @@
 
 
     Release notes
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
+
+
+
+
+
+
+    <li class="md-nav__item">
+      <a href="../substrate-preview-4/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Substrate Preview.4
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
+
+
+
+
+
+
+    <li class="md-nav__item">
+      <a href="../kitten-preview-2/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Kitten.V Preview.2
 
 
 
@@ -1004,6 +1175,64 @@
 
 
 
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+
+        <li class="md-nav__item">
+  <a href="#substrate-preview4" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Substrate Preview.4
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="Substrate Preview.4">
+      <ul class="md-nav__list">
+
+          <li class="md-nav__item">
+  <a href="#position-a-panel" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Position a panel
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#notify-and-ask-from-a-viewmodel" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Notify and ask from a ViewModel
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#inspect-logs-and-bindings" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Inspect logs and bindings
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+    </ul>
+
 </nav>
                   </div>
                 </div>
@@ -1102,10 +1331,97 @@ DI supplies a console, which enables F12.</p>
 </code></pre></div>
 <p>Install the optional tools package with a Debug-only reference if you want to omit it from Release builds:</p>
 <div class="highlight"><pre><span></span><code><span class="nt">&lt;ItemGroup</span><span class="w"> </span><span class="na">Condition=</span><span class="s">"'$(Configuration)' == 'Debug'"</span><span class="nt">&gt;</span>
-<span class="w">    </span><span class="nt">&lt;PackageReference</span><span class="w"> </span><span class="na">Include=</span><span class="s">"Substrate.DeveloperTools"</span><span class="w"> </span><span class="na">Version=</span><span class="s">"0.1.0-preview.3"</span><span class="w"> </span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;PackageReference</span><span class="w"> </span><span class="na">Include=</span><span class="s">"Substrate.DeveloperTools"</span><span class="w"> </span><span class="na">Version=</span><span class="s">"0.1.0-preview.4"</span><span class="w"> </span><span class="nt">/&gt;</span>
 <span class="nt">&lt;/ItemGroup&gt;</span>
 </code></pre></div>
 <p>Keep console-specific registrations and providers inside Debug-only compilation guards. See <a href="../dependency-injection/">dependency injection</a> for service setup.</p>
+<h2 id="substrate-preview4">Substrate Preview.4</h2>
+<h3 id="position-a-panel">Position a panel</h3>
+<p>Enable <code>CanMove</code> and <code>CanResize</code> to drag the title bar and resize the floating panel. With <code>CanMaximize</code> enabled, double-click the title bar or call <code>ToggleMaximize()</code> to fill the presenter and again to restore. With <code>CanDock</code> enabled, drag a floating panel towards a presenter edge. The animated preview shows the proposed placement. Release there to dock, or move away before releasing. Resize a docked panel using the edge facing the workspace.</p>
+<h3 id="notify-and-ask-from-a-viewmodel">Notify and ask from a ViewModel</h3>
+<p>Resolve the ViewModel and window in the same scope. The supplied <code>IOverlayService</code> routes requests to that window. Wait for its template to attach. The ViewModel needs no window, visual control or dispatcher reference.</p>
+<p><code>ShowToast</code> displays a temporary message. Use the InfoBar for a condition that persists until cleared.</p>
+<div class="highlight"><pre><span></span><code><span class="k">using</span><span class="w"> </span><span class="nn">Substrate.Core.Overlays</span><span class="p">;</span>
+
+<span class="k">public</span><span class="w"> </span><span class="k">sealed</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nf">ConnectionViewModel</span><span class="p">(</span><span class="n">IOverlayService</span><span class="w"> </span><span class="n">overlays</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">Disconnected</span><span class="p">()</span><span class="w"> </span><span class="o">=&gt;</span>
+<span class="w">        </span><span class="n">overlays</span><span class="p">.</span><span class="n">ShowInfoBar</span><span class="p">(</span><span class="s">"Waiting for network"</span><span class="p">,</span><span class="w"> </span><span class="n">NotificationSeverity</span><span class="p">.</span><span class="n">Warning</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">void</span><span class="w"> </span><span class="nf">Reconnected</span><span class="p">()</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="n">overlays</span><span class="p">.</span><span class="n">HideInfoBar</span><span class="p">();</span>
+<span class="w">        </span><span class="n">overlays</span><span class="p">.</span><span class="n">ShowToast</span><span class="p">(</span><span class="s">"Back online"</span><span class="p">,</span><span class="w"> </span><span class="n">NotificationSeverity</span><span class="p">.</span><span class="n">Success</span><span class="p">,</span>
+<span class="w">                           </span><span class="n">duration</span><span class="p">:</span><span class="w"> </span><span class="n">TimeSpan</span><span class="p">.</span><span class="n">FromSeconds</span><span class="p">(</span><span class="mi">3</span><span class="p">));</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<p>Prompt for a name, confirm it and report the outcome. Only an explicit Yes changes the selection. This example treats an unavailable presenter like a cancelled operation.</p>
+<div class="highlight"><pre><span></span><code><span class="k">using</span><span class="w"> </span><span class="nn">Substrate.Core.Overlays</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">System.Threading.Tasks</span><span class="p">;</span>
+
+<span class="k">public</span><span class="w"> </span><span class="k">sealed</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nf">SelectionViewModel</span><span class="p">(</span><span class="n">IOverlayService</span><span class="w"> </span><span class="n">overlays</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">SelectedName</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">private</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">""</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">async</span><span class="w"> </span><span class="n">Task</span><span class="w"> </span><span class="nf">SelectAsync</span><span class="p">()</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="kt">var</span><span class="w"> </span><span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">await</span><span class="w"> </span><span class="n">overlays</span><span class="p">.</span><span class="n">ShowPromptAsync</span><span class="p">(</span><span class="s">"Enter a name"</span><span class="p">,</span><span class="w"> </span><span class="s">"Select"</span><span class="p">,</span><span class="w"> </span><span class="n">SelectedName</span><span class="p">);</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="kt">string</span><span class="p">.</span><span class="n">IsNullOrWhiteSpace</span><span class="p">(</span><span class="n">name</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;&amp;</span>
+<span class="w">            </span><span class="k">await</span><span class="w"> </span><span class="n">overlays</span><span class="p">.</span><span class="n">ShowDialogAsync</span><span class="p">(</span><span class="s">$"Select {name}?"</span><span class="p">,</span><span class="w"> </span><span class="s">"Confirm"</span><span class="p">,</span>
+<span class="w">                </span><span class="n">DialogButtons</span><span class="p">.</span><span class="n">YesNoCancel</span><span class="p">)</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">DialogResult</span><span class="p">.</span><span class="n">Yes</span><span class="p">)</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">            </span><span class="n">SelectedName</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">name</span><span class="p">;</span>
+<span class="w">            </span><span class="n">overlays</span><span class="p">.</span><span class="n">ShowToast</span><span class="p">(</span><span class="s">$"Selected {name}"</span><span class="p">,</span><span class="w"> </span><span class="n">NotificationSeverity</span><span class="p">.</span><span class="n">Success</span><span class="p">);</span>
+<span class="w">            </span><span class="k">return</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+
+<span class="w">        </span><span class="n">overlays</span><span class="p">.</span><span class="n">ShowToast</span><span class="p">(</span><span class="s">"Selection cancelled"</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th><code>DialogButtons</code></th>
+<th>Button results (<code>DialogResult</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>OK</code> (default)</td>
+<td><code>OK</code></td>
+</tr>
+<tr>
+<td><code>OKCancel</code></td>
+<td><code>OK</code>, <code>Cancel</code></td>
+</tr>
+<tr>
+<td><code>YesNo</code></td>
+<td><code>Yes</code>, <code>No</code></td>
+</tr>
+<tr>
+<td><code>YesNoCancel</code></td>
+<td><code>Yes</code>, <code>No</code>, <code>Cancel</code></td>
+</tr>
+</tbody>
+</table>
+<p>The stock modal layer disables the underlying UI and cycles Tab and Shift+Tab within the layer. Focus enters the prompt editor or a button, preferring No for Yes/No choices. Enter in the prompt submits the text, including an empty string. Escape, closing the dialog or window, template replacement and dispatcher shutdown cancel an active request (<code>Cancel</code> or a null prompt). A missing presenter or a second simultaneous request returns <code>None</code> or null. Await each step before opening the next.</p>
+<p>Custom window templates need <code>PART_ToastHost</code>, <code>PART_InfoBarHost</code>, <code>PART_ModalLayer</code> and <code>PART_ModalPresenter</code> for these features. Retain the stock focus cycle and disabled underlay. See the <a href="../substrate-preview-4/#interface-migration">interface migration</a>.</p>
+<h3 id="inspect-logs-and-bindings">Inspect logs and bindings</h3>
+<p>In the startup example above, replace the optional console registration with the following before building the provider. Either tool can be omitted. Import <code>Microsoft.Extensions.DependencyInjection</code>, <code>Microsoft.Extensions.Logging</code> and <code>Substrate.DeveloperTools.DependencyInjection</code> in Debug.</p>
+<div class="highlight"><pre><span></span><code><span class="cp">#if DEBUG</span>
+<span class="n">services</span><span class="p">.</span><span class="n">AddSubstrateDeveloperTools</span><span class="p">()</span>
+<span class="w">        </span><span class="p">.</span><span class="n">AddSubstrateLogTool</span><span class="p">()</span>
+<span class="w">        </span><span class="p">.</span><span class="n">AddSubstrateBindingTool</span><span class="p">();</span>
+
+<span class="n">services</span><span class="p">.</span><span class="n">AddLogging</span><span class="p">(</span><span class="n">builder</span><span class="w"> </span><span class="o">=&gt;</span>
+<span class="w">    </span><span class="n">builder</span><span class="p">.</span><span class="n">AddFilter</span><span class="o">&lt;</span><span class="n">Substrate</span><span class="p">.</span><span class="n">Logging</span><span class="p">.</span><span class="n">LoggerProvider</span><span class="o">&gt;</span><span class="p">(</span><span class="n">LogLevel</span><span class="p">.</span><span class="n">Trace</span><span class="p">));</span>
+<span class="cp">#endif</span>
+</code></pre></div>
+<p>Inject <code>ILogger&lt;T&gt;</code> and write messages through Microsoft.Extensions.Logging. The optional provider filter above lowers the default Information threshold. In the console, toggle Trace, Debug, Information, Warning, Error and Critical independently. These display filters cannot recover events excluded by the provider. Keep regular logging registered separately if Release also needs it.</p>
+<p>Open <strong>Binding Explorer</strong> with the console visible. Pick a numbered view, DataContext or source instance to distinguish objects of the same type. Compare the live source path and value with the target property, value and status. Enable <strong>Errors only</strong>, select a row and copy its diagnostic details for a report. Review values for sensitive data before sharing.</p>
+<p>Discovery walks visible windows on the UI dispatcher, excluding the console. Click <strong>Refresh</strong> after adding controls. While visible, the tool samples discovered bindings once a second at background dispatcher priority and skips rebuilding unchanged rows. Hiding it stops sampling and clears the inspection. Discovery and sampling cost grow with the visual tree and binding count. Unrealised controls and other dispatchers are outside the scan. Unavailable values and changes between samples can limit diagnosis.</p>
 
 
 
@@ -1119,7 +1435,7 @@ DI supplies a console, which enables F12.</p>
 
 
 
-<div class="substrate-feedback" data-product="Substrate" data-version="0.1.0-preview.3"></div>
+<div class="substrate-feedback" data-product="Substrate" data-version="0.1.0-preview.4"></div>
 
               </article>
             </div>

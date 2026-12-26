@@ -1,5 +1,10 @@
 # Release notes
 
+## 26 December 2026
+
+- [Substrate 0.1.0-preview.4 and interface migration](substrate-preview-4.md)
+- [Kitten.V 0.1.0-preview.2 and template context changes](kitten-preview-2.md)
+
 ## Coordinated previews · {{ status }}
 
 {{ availability }} In Visual Studio, select nuget.org and enable **Include prerelease**.

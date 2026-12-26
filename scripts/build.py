@@ -30,7 +30,7 @@ developer-tools features fonts getting-started icons navigation notify roadmap t
 PAGES = {
     "": ("Build more. Configure less.", "Developer tools for .NET 10 WPF. Generate ViewModels with Kitten and build native interfaces with Substrate."),
     "kitten": ("Kitten.V for WPF", "Generate observable properties, ViewModels and commands from XAML with a Roslyn incremental generator."),
-    "substrate": ("Substrate for WPF", "Explore four MIT-licensed packages for .NET 10, including themed controls, observable state and developer tools."),
+    "substrate": ("Substrate for WPF", "Explore five MIT-licensed packages for .NET 10, including themed controls, observable state and developer tools."),
     "licensing": ("Licensing", "Compare Substrate MIT terms and the Kitten Free Preview licence for development and distribution."),
     "contact": ("Contact", "Substrate issue reporting, product feedback and licensing enquiries."),
 }

@@ -328,6 +328,34 @@
 
 
 
+
+
+
+
+
+
+    <li class="md-nav__item">
+      <a href="../template-contexts/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Template contexts
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
           </ul>
         </nav>
 
@@ -484,6 +512,24 @@
 
 
 
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Observable view models
+
+
+
+  </span>
+
+
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+
       <a href="./" class="md-nav__link md-nav__link--active">
 
 
@@ -500,6 +546,36 @@
 
 
       </a>
+
+
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+
+
+
+
+
+
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+
+        <li class="md-nav__item">
+  <a href="#collection-dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Collection dependencies
+
+    </span>
+  </a>
+
+</li>
+
+    </ul>
+
+</nav>
 
     </li>
 
@@ -874,6 +950,62 @@
 
 
     <li class="md-nav__item">
+      <a href="../substrate-preview-4/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Substrate Preview.4
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
+
+
+
+
+
+
+    <li class="md-nav__item">
+      <a href="../kitten-preview-2/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Kitten.V Preview.2
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
+
+
+
+
+
+
+    <li class="md-nav__item">
       <a href="../preview-2/" class="md-nav__link">
 
 
@@ -1004,6 +1136,25 @@
 
 
 
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+
+        <li class="md-nav__item">
+  <a href="#collection-dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Collection dependencies
+
+    </span>
+  </a>
+
+</li>
+
+    </ul>
+
 </nav>
                   </div>
                 </div>
@@ -1042,6 +1193,27 @@
 <span class="p">}</span>
 </code></pre></div>
 <p>Registration supports changing, changed, coerce and validate delegates, or convention-based callbacks selected by <code>PropertyCallbacks</code>. Metadata is shared by type; values are not. Objects are intended for single-threaded use. For navigation-aware ViewModels derive from <code>Substrate.Core.Services.SubstrateViewModel</code>, which adds asynchronous lifecycle methods without referencing WPF.</p>
+<h2 id="collection-dependencies">Collection dependencies</h2>
+<p>In Substrate Preview.4, use the existing registration syntax with a collection property name. No handwritten <code>CollectionChanged</code> handler is needed.</p>
+<div class="highlight"><pre><span></span><code><span class="k">using</span><span class="w"> </span><span class="nn">System.Collections.ObjectModel</span><span class="p">;</span>
+<span class="k">using</span><span class="w"> </span><span class="nn">Substrate.Core</span><span class="p">;</span>
+
+<span class="k">public</span><span class="w"> </span><span class="k">sealed</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">MainViewModel</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">SubstrateObject</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="k">static</span><span class="w"> </span><span class="k">readonly</span><span class="w"> </span><span class="n">ComputedProperty</span><span class="w"> </span><span class="n">HasItemsProperty</span><span class="w"> </span><span class="o">=</span>
+<span class="w">        </span><span class="n">ObservableProperty</span><span class="p">.</span><span class="n">RegisterComputed</span><span class="o">&lt;</span><span class="n">MainViewModel</span><span class="o">&gt;</span><span class="p">([</span><span class="k">nameof</span><span class="p">(</span><span class="n">Items</span><span class="p">)]);</span>
+
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="n">ObservableCollection</span><span class="o">&lt;</span><span class="kt">string</span><span class="o">&gt;</span><span class="w"> </span><span class="n">Items</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[];</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">bool</span><span class="w"> </span><span class="n">HasItems</span><span class="w"> </span><span class="o">=&gt;</span><span class="w"> </span><span class="n">Items</span><span class="p">.</span><span class="n">Count</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="p">}</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="nt">&lt;s:SubstrateConditionalControl</span><span class="w"> </span><span class="na">xmlns:s=</span><span class="s">"https://substrate.dev/wpf"</span>
+<span class="w">                               </span><span class="na">Predicate=</span><span class="s">"{Binding HasItems}"</span>
+<span class="w">                               </span><span class="na">TrueContent=</span><span class="s">"Results available"</span>
+<span class="w">                               </span><span class="na">FalseContent=</span><span class="s">"No results"</span><span class="w"> </span><span class="nt">/&gt;</span>
+</code></pre></div>
+<p>With <code>MainViewModel</code> as the DataContext, call <code>Items.Add("first")</code> and then <code>Items.Clear()</code>. The <a href="../controls/#choose-content-with-a-nullable-predicate">conditional control</a> switches branches on each change.</p>
+<p>Core begins observing getter-only sources when the first <code>PropertyChanged</code> listener subscribes. Add, remove, replace, move and reset on an <code>INotifyCollectionChanged</code> source notify dependent names once per event, even if the computed value stays equal. Membership changes leave the collection property itself unchanged. For a replaceable property using <code>Get</code> and <code>Set</code>, assigning a different collection updates subscriptions and notifies the source before dependants. The old collection stops driving that dependency. Changes to individual item properties require separate observation.</p>
 
 
 
@@ -1055,7 +1227,7 @@
 
 
 
-<div class="substrate-feedback" data-product="Substrate" data-version="0.1.0-preview.3"></div>
+<div class="substrate-feedback" data-product="Substrate" data-version="0.1.0-preview.4"></div>
 
               </article>
             </div>

@@ -22,6 +22,8 @@ services.AddScoped<INavigationService, NavigationService>();
 services.AddSubstrate();
 ```
 
+In [Substrate Preview.4](substrate-preview-4.md), replace those three registration calls with `services.AddSubstrate(ServiceLifetime.Scoped);` for the same per-window navigation lifetime. Resolve the window and its ViewModels in the same scope for [notifications and dialogs](developer-tools.md#notify-and-ask-from-a-viewmodel).
+
 Resolve a separate service for each concurrent navigation host. Assign it
 through the host's `NavigationService` dependency property. Define implicit
 WPF data templates for the destination view-model types. In this fragment,

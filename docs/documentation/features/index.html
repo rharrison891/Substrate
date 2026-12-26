@@ -328,6 +328,34 @@
 
 
 
+
+
+
+
+
+
+    <li class="md-nav__item">
+      <a href="../template-contexts/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Template contexts
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
           </ul>
         </nav>
 
@@ -933,6 +961,62 @@
 
 
     <li class="md-nav__item">
+      <a href="../substrate-preview-4/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Substrate Preview.4
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
+
+
+
+
+
+
+    <li class="md-nav__item">
+      <a href="../kitten-preview-2/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Kitten.V Preview.2
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
+
+
+
+
+
+
+    <li class="md-nav__item">
       <a href="../preview-2/" class="md-nav__link">
 
 
@@ -1112,7 +1196,7 @@
 
 
 <h1 id="framework-overview">Framework overview</h1>
-<p>Substrate 0.1.0-preview.3 is distributed in four NuGet packages. Install only the parts your application needs. In Visual Studio, select nuget.org and enable <strong>Include prerelease</strong>.</p>
+<p>Substrate 0.1.0-preview.4 is distributed in five NuGet packages. Install only the parts your application needs. In Visual Studio, select nuget.org and enable <strong>Include prerelease</strong>.</p>
 <table>
 <thead>
 <tr>
@@ -1122,28 +1206,32 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="https://www.nuget.org/packages/Substrate.Core/0.1.0-preview.3">Substrate.Core</a></td>
+<td><a href="https://www.nuget.org/packages/Substrate.Core/0.1.0-preview.4">Substrate.Core</a></td>
 <td>Observable objects, commands, navigation and ViewModel lifecycle</td>
 </tr>
 <tr>
-<td><a href="https://www.nuget.org/packages/Substrate.PresentationFramework/0.1.0-preview.3">Substrate.PresentationFramework</a></td>
+<td><a href="https://www.nuget.org/packages/Substrate.PresentationFramework/0.1.0-preview.4">Substrate.PresentationFramework</a></td>
 <td>Native WPF controls, property helpers, themes, icons, window chrome, overlays and animation</td>
 </tr>
 <tr>
-<td><a href="https://www.nuget.org/packages/Substrate.DependencyInjection/0.1.0-preview.3">Substrate.DependencyInjection</a></td>
+<td><a href="https://www.nuget.org/packages/Substrate.DependencyInjection/0.1.0-preview.4">Substrate.DependencyInjection</a></td>
 <td>Optional Microsoft DI integration</td>
 </tr>
 <tr>
-<td><a href="https://www.nuget.org/packages/Substrate.DeveloperTools/0.1.0-preview.3">Substrate.DeveloperTools</a></td>
+<td><a href="https://www.nuget.org/packages/Substrate.DeveloperTools/0.1.0-preview.4">Substrate.DeveloperTools</a></td>
 <td>Extensible in-application developer console</td>
+</tr>
+<tr>
+<td><a href="https://www.nuget.org/packages/Substrate.Logging/0.1.0-preview.4">Substrate.Logging</a></td>
+<td>In-memory logging provider for <a href="../developer-tools/#inspect-logs-and-bindings">console log inspection</a></td>
 </tr>
 </tbody>
 </table>
-<p>Core and DI target .NET 10; WPF applications target <code>net10.0-windows</code> with <code>UseWPF</code> enabled. PresentationFramework and DeveloperTools are Windows-specific.</p>
+<p>Logging targets .NET Standard 2.0. Core and DI target .NET 10. WPF applications target <code>net10.0-windows</code> with <code>UseWPF</code> enabled. PresentationFramework and DeveloperTools are Windows-specific.</p>
 <h2 id="native-by-design">Native by design</h2>
 <p>The framework's external Roslyn development tools generate partial subclasses of native WPF controls and default styles. Consumers use compiled packages, not the generator. WPF retains ownership of dependency property values, bindings, templates and event dispatch. Native controls can be mixed with Substrate controls.</p>
 <h2 id="release-and-licensing">Release and licensing</h2>
-<p>0.1.0-preview.3 is a prerelease distributed under MIT. Embedded Material Symbols fonts are distributed under Apache 2.0, with notices included in the presentation package. The preview is not a promise of stable APIs or exhaustive visual and accessibility coverage.</p>
+<p>0.1.0-preview.4 is a prerelease distributed under MIT. Embedded Material Symbols fonts are distributed under Apache 2.0, with notices included in the presentation package. The preview is not a promise of stable APIs or exhaustive visual and accessibility coverage.</p>
 <p><a href="../getting-started/">Install the framework</a> or explore <a href="../developer-tools/">developer tools</a>.</p>
 
 
@@ -1158,7 +1246,7 @@
 
 
 
-<div class="substrate-feedback" data-product="Substrate" data-version="0.1.0-preview.3"></div>
+<div class="substrate-feedback" data-product="Substrate" data-version="0.1.0-preview.4"></div>
 
               </article>
             </div>

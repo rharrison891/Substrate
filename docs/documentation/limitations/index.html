@@ -326,6 +326,34 @@
 
 
 
+
+
+
+
+
+
+    <li class="md-nav__item">
+      <a href="../template-contexts/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Template contexts
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
           </ul>
         </nav>
 
@@ -860,6 +888,62 @@
 
 
     <li class="md-nav__item">
+      <a href="../substrate-preview-4/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Substrate Preview.4
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
+
+
+
+
+
+
+    <li class="md-nav__item">
+      <a href="../kitten-preview-2/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Kitten.V Preview.2
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
+
+
+
+
+
+
+    <li class="md-nav__item">
       <a href="../preview-2/" class="md-nav__link">
 
 
@@ -1021,6 +1105,17 @@
 </li>
 
         <li class="md-nav__item">
+  <a href="#collection-tracking-templates-and-dialogs" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Collection tracking, templates and dialogs
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
   <a href="#substrate-previews" class="md-nav__link">
     <span class="md-ellipsis">
 
@@ -1077,6 +1172,17 @@
 </li>
 
         <li class="md-nav__item">
+  <a href="#collection-tracking-templates-and-dialogs" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Collection tracking, templates and dialogs
+
+    </span>
+  </a>
+
+</li>
+
+        <li class="md-nav__item">
   <a href="#substrate-previews" class="md-nav__link">
     <span class="md-ellipsis">
 
@@ -1112,10 +1218,12 @@
 <ul>
 <li>The supported consumer is a Windows C# WPF application targeting <code>net10.0-windows</code>. A compatible Roslyn host is required.</li>
 <li>Ambiguous targets, converters, dynamic contexts and runtime resources can hide model types. Declare those members explicitly. ElementName and RelativeSource require a resolvable scope or owner.</li>
-<li>Use direct reads in a public instance getter on a non-generic partial SubstrateObject subclass. Make containing classes partial. Helper methods, nested paths, collection contents and other instances are outside automatic computed tracking. Manage their subscriptions and cleanup yourself.</li>
+<li>Use direct reads in a public instance getter on a non-generic partial SubstrateObject subclass. Make containing classes partial. Helper methods, nested paths, individual item properties and other instances are outside automatic computed tracking. Manage their subscriptions and cleanup yourself.</li>
 <li>Template setters alone do not establish a dependency property. Attached and read-only generation and arbitrary template paths are outside this preview.</li>
 <li>Temporary WPF builds can omit inline external linked Page items. Prefer local WPF Pages. For linked files, define the item once in a separately imported props file.</li>
 </ul>
+<h2 id="collection-tracking-templates-and-dialogs">Collection tracking, templates and dialogs</h2>
+<p><a href="../notify/#collection-dependencies">Core collection tracking</a> requires a registered dependency and observable membership changes. <a href="../template-contexts/">Custom template resolution</a> requires evidence of a source type. Small presenters can clip dialog bodies. Multi-monitor and mixed-DPI manual checks remain open.</p>
 <h2 id="substrate-previews">Substrate previews</h2>
 <p>Some generated controls retain native templates. Added appearance properties may have no effect until a template consumes them. Check <a href="../controls/">control guidance</a> and test accessibility and keyboard interaction in your application. APIs and styles can change.</p>
 

@@ -328,6 +328,34 @@
 
 
 
+
+
+
+
+
+
+    <li class="md-nav__item">
+      <a href="../template-contexts/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Template contexts
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
           </ul>
         </nav>
 
@@ -874,6 +902,62 @@
 
 
     <li class="md-nav__item">
+      <a href="../substrate-preview-4/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Substrate Preview.4
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
+
+
+
+
+
+
+    <li class="md-nav__item">
+      <a href="../kitten-preview-2/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Kitten.V Preview.2
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
+
+
+
+
+
+
+    <li class="md-nav__item">
       <a href="../preview-2/" class="md-nav__link">
 
 
@@ -1041,6 +1125,7 @@ navigation stack for each scope, register the scoped services first.</p>
 <span class="n">services</span><span class="p">.</span><span class="n">AddScoped</span><span class="o">&lt;</span><span class="n">INavigationService</span><span class="p">,</span><span class="w"> </span><span class="n">NavigationService</span><span class="o">&gt;</span><span class="p">();</span>
 <span class="n">services</span><span class="p">.</span><span class="n">AddSubstrate</span><span class="p">();</span>
 </code></pre></div>
+<p>In <a href="../substrate-preview-4/">Substrate Preview.4</a>, replace those three registration calls with <code>services.AddSubstrate(ServiceLifetime.Scoped);</code> for the same per-window navigation lifetime. Resolve the window and its ViewModels in the same scope for <a href="../developer-tools/#notify-and-ask-from-a-viewmodel">notifications and dialogs</a>.</p>
 <p>Resolve a separate service for each concurrent navigation host. Assign it
 through the host's <code>NavigationService</code> dependency property. Define implicit
 WPF data templates for the destination view-model types. In this fragment,
@@ -1087,7 +1172,7 @@ created objects yourself. Register disposable models so DI tracks them.</p>
 
 
 
-<div class="substrate-feedback" data-product="Substrate" data-version="0.1.0-preview.3"></div>
+<div class="substrate-feedback" data-product="Substrate" data-version="0.1.0-preview.4"></div>
 
               </article>
             </div>

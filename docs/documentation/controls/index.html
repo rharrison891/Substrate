@@ -328,6 +328,34 @@
 
 
 
+
+
+
+
+
+
+    <li class="md-nav__item">
+      <a href="../template-contexts/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Template contexts
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
           </ul>
         </nav>
 
@@ -534,6 +562,56 @@
     <span class="md-ellipsis">
 
         Bind an editor and a command
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
+        <li class="md-nav__item">
+  <a href="#substrate-preview4" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Substrate Preview.4
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="Substrate Preview.4">
+      <ul class="md-nav__list">
+
+          <li class="md-nav__item">
+  <a href="#choose-content-with-a-nullable-predicate" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Choose content with a nullable predicate
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#debounce-edits" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Debounce edits
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#checkboxes-and-keyboard-focus" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Checkboxes and keyboard focus
 
     </span>
   </a>
@@ -950,6 +1028,62 @@
 
 
     <li class="md-nav__item">
+      <a href="../substrate-preview-4/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Substrate Preview.4
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
+
+
+
+
+
+
+    <li class="md-nav__item">
+      <a href="../kitten-preview-2/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Kitten.V Preview.2
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
+
+
+
+
+
+
+    <li class="md-nav__item">
       <a href="../preview-2/" class="md-nav__link">
 
 
@@ -1125,6 +1259,56 @@
 
 </li>
 
+        <li class="md-nav__item">
+  <a href="#substrate-preview4" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Substrate Preview.4
+
+    </span>
+  </a>
+
+    <nav class="md-nav" aria-label="Substrate Preview.4">
+      <ul class="md-nav__list">
+
+          <li class="md-nav__item">
+  <a href="#choose-content-with-a-nullable-predicate" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Choose content with a nullable predicate
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#debounce-edits" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Debounce edits
+
+    </span>
+  </a>
+
+</li>
+
+          <li class="md-nav__item">
+  <a href="#checkboxes-and-keyboard-focus" class="md-nav__link">
+    <span class="md-ellipsis">
+
+        Checkboxes and keyboard focus
+
+    </span>
+  </a>
+
+</li>
+
+      </ul>
+    </nav>
+
+</li>
+
     </ul>
 
 </nav>
@@ -1187,6 +1371,26 @@ describe the current edit. Use <code>Minimum</code>, <code>Maximum</code>, <code
 Choose one authoritative committed binding for deferred numeric edits.
 Two independent WPF source updates cannot be committed atomically.</p>
 <p>Use <code>SubstrateLabelledContent</code> to wrap an editor with a label, and <code>SubstrateClock</code> for time display. Labelled content preserves normal WPF DataContext inheritance. See <a href="../commands/">commands</a> for the view model pattern and <a href="../developer-tools/">overlays</a> for dockable content.</p>
+<h2 id="substrate-preview4">Substrate Preview.4</h2>
+<h3 id="choose-content-with-a-nullable-predicate">Choose content with a nullable predicate</h3>
+<p>Bind <code>Predicate</code> to a <code>bool?</code>. True selects <code>TrueContent</code>, false selects <code>FalseContent</code> and null selects <code>NullContent</code>. Each accepts a value or UI element and has a corresponding <code>TrueContentTemplate</code>, <code>FalseContentTemplate</code> or <code>NullContentTemplate</code>. Here the true branch presents the current model.</p>
+<div class="highlight"><pre><span></span><code><span class="nt">&lt;s:SubstrateConditionalControl</span><span class="w"> </span><span class="na">Predicate=</span><span class="s">"{Binding Ready}"</span>
+<span class="w">    </span><span class="na">NullContent=</span><span class="s">"Checking…"</span><span class="w"> </span><span class="na">FalseContent=</span><span class="s">"Offline"</span><span class="w"> </span><span class="na">TrueContent=</span><span class="s">"{Binding}"</span><span class="nt">&gt;</span>
+<span class="w">    </span><span class="nt">&lt;s:SubstrateConditionalControl.TrueContentTemplate&gt;</span>
+<span class="w">        </span><span class="nt">&lt;DataTemplate&gt;</span>
+<span class="w">            </span><span class="nt">&lt;TextBlock</span><span class="w"> </span><span class="na">Text=</span><span class="s">"{Binding DisplayName}"</span><span class="w"> </span><span class="nt">/&gt;</span>
+<span class="w">        </span><span class="nt">&lt;/DataTemplate&gt;</span>
+<span class="w">    </span><span class="nt">&lt;/s:SubstrateConditionalControl.TrueContentTemplate&gt;</span>
+<span class="nt">&lt;/s:SubstrateConditionalControl&gt;</span>
+</code></pre></div>
+<p>See <a href="../notify/#collection-dependencies">collection-driven content</a> and <a href="../template-contexts/">Kitten template ownership</a>.</p>
+<h3 id="debounce-edits">Debounce edits</h3>
+<div class="highlight"><pre><span></span><code><span class="nt">&lt;s:SubstrateModernTextBox</span><span class="w"> </span><span class="na">EditMode=</span><span class="s">"Debounced"</span><span class="w"> </span><span class="na">DebounceDelay=</span><span class="s">"0:0:0.5"</span>
+<span class="w">                          </span><span class="na">CommittedText=</span><span class="s">"{Binding SearchText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"</span><span class="w"> </span><span class="nt">/&gt;</span>
+</code></pre></div>
+<p>Each edit restarts the delay. After 500 ms without another edit the latest text is confirmed. Bind to <code>CommittedText</code> for the confirmed value. Binding to <code>Text</code> retains normal WPF update behaviour, including its configured <code>UpdateSourceTrigger</code>. A non-positive delay disables automatic confirmation. <code>CancelEdit()</code> cancels pending confirmation.</p>
+<h3 id="checkboxes-and-keyboard-focus">Checkboxes and keyboard focus</h3>
+<p>The themed <code>SubstrateCheckBox</code> centres the box vertically and respects content alignment. Its focus ring appears without shifting the box. Tab to the checkbox and press Space to toggle. The animated checkmark clears on a state change, including rapid transitions to the separate indeterminate mark with <code>IsThreeState="True"</code>. See also <a href="../developer-tools/#notify-and-ask-from-a-viewmodel">modal focus and cancellation</a>.</p>
 
 
 
@@ -1200,7 +1404,7 @@ Two independent WPF source updates cannot be committed atomically.</p>
 
 
 
-<div class="substrate-feedback" data-product="Substrate" data-version="0.1.0-preview.3"></div>
+<div class="substrate-feedback" data-product="Substrate" data-version="0.1.0-preview.4"></div>
 
               </article>
             </div>
