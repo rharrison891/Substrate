@@ -5,7 +5,7 @@ Build a Contacts window that updates a full name as you type and greets you when
 !!! info "Kitten.V {{ kitten }} · {{ status }}"
     Kitten.V restores Substrate.Core {{ substrate }} automatically. No PresentationFramework reference is required.
 
-For Preview.2, see [custom templates and the generation pipeline](template-contexts.md).
+See [what changed in Preview.3](kitten-preview-3.md) and [how custom templates resolve their context](template-contexts.md).
 
 ## 1. Create a WPF application
 

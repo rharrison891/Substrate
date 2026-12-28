@@ -1027,6 +1027,34 @@
 
 
     <li class="md-nav__item">
+      <a href="../kitten-preview-3/" class="md-nav__link">
+
+
+
+  <span class="md-ellipsis">
+
+
+    Kitten.V Preview.3
+
+
+
+  </span>
+
+
+
+      </a>
+    </li>
+
+
+
+
+
+
+
+
+
+
+    <li class="md-nav__item">
       <a href="../substrate-preview-4/" class="md-nav__link">
 
 
@@ -1330,10 +1358,10 @@
 <h1 id="kitten-quick-start">Kitten quick start</h1>
 <p>Build a Contacts window that updates a full name as you type and greets you when you click Save.</p>
 <div class="admonition info">
-<p class="admonition-title">Kitten.V 0.1.0-preview.2 · Available on NuGet.org</p>
+<p class="admonition-title">Kitten.V 0.1.0-preview.3 · Available on NuGet.org</p>
 <p>Kitten.V restores Substrate.Core 0.1.0-preview.4 automatically. No PresentationFramework reference is required.</p>
 </div>
-<p>For Preview.2, see <a href="../template-contexts/">custom templates and the generation pipeline</a>.</p>
+<p>See <a href="../kitten-preview-3/">what changed in Preview.3</a> and <a href="../template-contexts/">how custom templates resolve their context</a>.</p>
 <h2 id="1-create-a-wpf-application">1. Create a WPF application</h2>
 <p>Use Windows, C# and a WPF-enabled .NET 10 SDK. The tested SDK is 10.0.401. Use a Roslyn host compatible with Microsoft.CodeAnalysis.CSharp 5.9.0.</p>
 <div class="highlight"><pre><span></span><code><span class="n">dotnet</span> <span class="n">new</span> <span class="n">wpf</span> <span class="n">-n</span> <span class="n">Contacts</span> <span class="o">-f</span> <span class="n">net10</span><span class="p">.</span><span class="n">0</span>
@@ -1341,8 +1369,8 @@
 </code></pre></div>
 <p>Keep the template's <code>net10.0-windows</code> target and <code>UseWPF</code> enabled.</p>
 <h2 id="2-install-one-package">2. Install one package</h2>
-<p>In Visual Studio, open Manage NuGet Packages, select nuget.org and enable <strong>Include prerelease</strong>. Choose <a href="https://www.nuget.org/packages/Kitten.V/0.1.0-preview.2">Kitten.V 0.1.0-preview.2</a>. Alternatively, run this command in the project directory.</p>
-<div class="highlight"><pre><span></span><code><span class="n">dotnet</span> <span class="n">add</span> <span class="n">package</span> <span class="n">Kitten</span><span class="p">.</span><span class="n">V</span> <span class="p">-</span><span class="n">-version</span> <span class="s2">"[0.1.0-preview.2]"</span>
+<p>In Visual Studio, open Manage NuGet Packages, select nuget.org and enable <strong>Include prerelease</strong>. Choose <a href="https://www.nuget.org/packages/Kitten.V/0.1.0-preview.3">Kitten.V 0.1.0-preview.3</a>. Alternatively, run this command in the project directory.</p>
+<div class="highlight"><pre><span></span><code><span class="n">dotnet</span> <span class="n">add</span> <span class="n">package</span> <span class="n">Kitten</span><span class="p">.</span><span class="n">V</span> <span class="p">-</span><span class="n">-version</span> <span class="s2">"[0.1.0-preview.3]"</span>
 </code></pre></div>
 <h2 id="3-bind-the-window-to-itself">3. Bind the Window to itself</h2>
 <p>Replace <code>MainWindow.xaml</code>. RelativeSource Self tells WPF to look for ViewModel on this Window. Its children inherit that DataContext.</p>
@@ -1410,7 +1438,7 @@
 
 
 
-<div class="substrate-feedback" data-product="Kitten.V" data-version="0.1.0-preview.2"></div>
+<div class="substrate-feedback" data-product="Kitten.V" data-version="0.1.0-preview.3"></div>
 
               </article>
             </div>

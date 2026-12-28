@@ -1,5 +1,9 @@
 # Release notes
 
+## 28 December 2026
+
+- [Kitten.V 0.1.0-preview.3 and WPF binding contexts](kitten-preview-3.md)
+
 ## 26 December 2026
 
 - [Substrate 0.1.0-preview.4 and interface migration](substrate-preview-4.md)

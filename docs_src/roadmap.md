@@ -6,6 +6,10 @@ Substrate is in developer preview. This roadmap describes direction, not release
 
 Native WPF controls and styles, observable and dependency property helpers, commands, theme switching, font icons, awaitable animations, ViewModel navigation, DI integration, dockable overlays and an extensible developer console.
 
+## Kitten.V Preview.3
+
+[Preview.3](kitten-preview-3.md) improves generation inside tabs and inline styles and infers command parameters from selection.
+
 ## Released 26 December 2026
 
 [Substrate Preview.4](substrate-preview-4.md) adds dialogs and notifications. [Kitten.V Preview.2](kitten-preview-2.md) improves custom template resolution.

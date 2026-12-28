@@ -49,6 +49,7 @@ nav:
   - Tutorials and examples: examples.md
   - Releases:
       - Release notes: releases.md
+      - Kitten.V Preview.3: kitten-preview-3.md
       - Substrate Preview.4: substrate-preview-4.md
       - Kitten.V Preview.2: kitten-preview-2.md
       - Substrate Preview.2: preview-2.md

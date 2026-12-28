@@ -1,7 +1,7 @@
 KITTEN FREE PREVIEW LICENCE
 
 Licence Version: 1.0
-Applicable Release: Kitten.V 0.1.0-preview.2
+Applicable Release: Kitten.V 0.1.0-preview.3
 
 Copyright © 2026 Richard Harrison, trading as Substrate Solutions where applicable.
 All rights reserved.
